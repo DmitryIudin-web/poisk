@@ -4,6 +4,7 @@ import html
 import json
 from collections.abc import Callable, Iterable
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 
@@ -218,6 +219,9 @@ def _telegram_transport(token: str, chat_id: str, text: str) -> None:
     try:
         with urlopen(request, timeout=20) as response:
             payload = json.loads(response.read().decode("utf-8"))
+    except HTTPError as error:
+        # Keep the status actionable without logging the token-bearing URL or body.
+        raise TelegramError(f"Telegram delivery failed: HTTP {error.code}") from None
     except Exception as error:
         raise TelegramError(f"Telegram delivery failed: {type(error).__name__}") from error
     if not payload.get("ok"):
@@ -231,6 +235,9 @@ def _telegram_photo_transport(token: str, chat_id: str, photo: str, caption: str
     try:
         with urlopen(request, timeout=20) as response:
             payload = json.loads(response.read().decode("utf-8"))
+    except HTTPError as error:
+        # Do not expose the API response, request URL, chat, or caption in logs.
+        raise TelegramError(f"Telegram photo delivery failed: HTTP {error.code}") from None
     except Exception as error:
         raise TelegramError(f"Telegram photo delivery failed: {type(error).__name__}") from error
     if not payload.get("ok"):
