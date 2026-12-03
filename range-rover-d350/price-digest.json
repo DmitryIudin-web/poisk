@@ -2,7 +2,7 @@
   "candidates": [
     {
       "listing": {
-        "advertised_price": 23990000,
+        "advertised_price": 23600000,
         "cash_price": null,
         "commercial_recycling_fee_status": null,
         "dcc": {
@@ -14,10 +14,10 @@
           "source_text": null,
           "value": null
         },
-        "image_url": "https://s.auto.drom.ru/photo/v2/gxy9_EWijKZEW-ObBK_Lpq0gCjOC_5S_EsqT7C7dMQExak68HpED80XYCc2xVIJa8wQoxgQ2vJPd-W34/ttn.jpg",
+        "image_url": "https://s.auto.drom.ru/photo/v2/pDajIXYs6Brabi6x6CGWH_2dIhGkh2iqQCudkRHEfOMr_3SMJD_CrncvPs7_xlp0VXkl68z-oXyxOmKI/ttn.jpg",
         "in_stock": {
-          "source_text": "В наличии",
-          "value": true
+          "source_text": null,
+          "value": null
         },
         "interior_black": {
           "source_text": null,
@@ -27,9 +27,9 @@
           "source_text": "с пробегом",
           "value": false
         },
-        "listing_id": "594474892",
+        "listing_id": "126142858",
         "location": "Москва",
-        "mileage_km": 36,
+        "mileage_km": null,
         "model_match": {
           "source_text": "Land Rover Range Rover",
           "value": true
@@ -57,12 +57,12 @@
         },
         "target_id": "range-rover-l460-d350-autobiography-2026",
         "target_name": "Range Rover L460 D350 Autobiography 2026",
-        "title": "Продажа Ленд Ровер Рендж Ровер 2026, 23 990 000 руб",
+        "title": "Продажа Land Rover Range Rover 2026, 23 600 000 руб",
         "top_trim": {
           "source_text": "Autobiography",
           "value": true
         },
-        "url": "https://auto.drom.ru/spb/land_rover/range_rover/594474892.html",
+        "url": "https://auto.drom.ru/novosibirsk/land_rover/range_rover/126142858.html",
         "vin": null,
         "year": 2026
       },
@@ -70,6 +70,8 @@
         "rear_seat_entertainment",
         "exterior_black",
         "interior_black",
+        "mileage",
+        "in_stock",
         "cash_price"
       ],
       "status": "candidate"
@@ -152,9 +154,9 @@
     }
   ],
   "confirmed": [],
-  "failed_sources": 6,
-  "observed_at": "2026-12-02T10:53:03Z",
-  "successful_sources": 3,
+  "failed_sources": 5,
+  "observed_at": "2026-12-03T13:24:08Z",
+  "successful_sources": 4,
   "target_id": "range-rover-l460-d350-autobiography-2026",
   "target_name": "Range Rover L460 D350 Autobiography 2026",
   "version": 1
