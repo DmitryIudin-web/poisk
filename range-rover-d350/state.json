@@ -15814,7 +15814,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 318,
+      "misses": 319,
       "missing": [
         "model_match",
         "interior_black"
@@ -15889,7 +15889,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 185,
+      "misses": 186,
       "missing": [
         "interior_black"
       ],
@@ -15963,7 +15963,7 @@
         "vin": "UMFELDBELEUCHTUNG",
         "year": null
       },
-      "misses": 257,
+      "misses": 258,
       "missing": [
         "model_match",
         "exterior_black",
@@ -16039,7 +16039,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 71,
+      "misses": 72,
       "missing": [
         "model_match",
         "exterior_black",
@@ -16115,7 +16115,7 @@
         "vin": "SALKA9BWXTA386669",
         "year": null
       },
-      "misses": 40,
+      "misses": 41,
       "missing": [
         "rear_seat_entertainment",
         "year",
@@ -16194,7 +16194,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 197,
+      "misses": 198,
       "missing": [
         "interior_black"
       ],
@@ -16268,13 +16268,92 @@
         "vin": null,
         "year": null
       },
-      "misses": 80,
+      "misses": 81,
       "missing": [
         "powertrain_match",
         "interior_black"
       ],
       "removed": false,
       "status": "irrelevant"
+    },
+    "range-rover-l460-d350-autobiography-2026:autoscout24:0fd3f6de-fedd-4c3e-b308-95899ad0b20b": {
+      "last_seen_at": "2026-12-04T08:37:40Z",
+      "listing": {
+        "advertised_price": 177600,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://prod.pictures.autoscout24.net/listing-images/0fd3f6de-fedd-4c3e-b308-95899ad0b20b_59512276-fa5a-4807-afeb-5cd08ab8cf57.jpg/1920x1080.jpg",
+        "in_stock": {
+          "source_text": null,
+          "value": null
+        },
+        "interior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "is_new": {
+          "source_text": null,
+          "value": null
+        },
+        "listing_id": "0fd3f6de-fedd-4c3e-b308-95899ad0b20b",
+        "location": "Chemnitz",
+        "mileage_km": 500,
+        "model_match": {
+          "source_text": "Land Rover Range Rover",
+          "value": true
+        },
+        "powertrain_match": {
+          "source_text": "D350",
+          "value": true
+        },
+        "price_currency": "EUR",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "europe",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "autoscout24",
+        "source_market": "europe",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "range-rover-l460-d350-autobiography-2026",
+        "target_name": "Range Rover L460 D350 Autobiography 2026",
+        "title": "Land Rover for € 177,600",
+        "top_trim": {
+          "source_text": "AUTOBIOGRAPHY",
+          "value": true
+        },
+        "url": "https://www.autoscout24.com/offers/land-rover-range-rover-d350-autobiography-nsw+hud+pano+acc-diesel-grey-cat_ma15641mo15793-0fd3f6de-fedd-4c3e-b308-95899ad0b20b",
+        "vin": null,
+        "year": null
+      },
+      "misses": 0,
+      "missing": [
+        "rear_seat_entertainment",
+        "year",
+        "exterior_black",
+        "interior_black",
+        "in_stock",
+        "steering_left"
+      ],
+      "removed": false,
+      "status": "candidate"
     },
     "range-rover-l460-d350-autobiography-2026:autoscout24:17e78d56-77b7-41b1-9e0c-69f8404ff414": {
       "last_seen_at": "2026-09-09T14:37:41Z",
@@ -16343,7 +16422,7 @@
         "vin": "UMFELDBELEUCHTUNG",
         "year": null
       },
-      "misses": 369,
+      "misses": 370,
       "missing": [
         "model_match",
         "interior_black"
@@ -16418,7 +16497,7 @@
         "vin": "SALKA9BWXTA386669",
         "year": null
       },
-      "misses": 1,
+      "misses": 2,
       "missing": [
         "rear_seat_entertainment",
         "year",
@@ -16497,7 +16576,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 212,
+      "misses": 213,
       "missing": [
         "exterior_black",
         "interior_black"
@@ -16572,7 +16651,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 18,
+      "misses": 19,
       "missing": [
         "model_match",
         "interior_black"
@@ -16581,7 +16660,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:autoscout24:1bdb8270-d122-4ccf-b0c6-e60d826a933f": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 178900,
         "cash_price": null,
@@ -16725,7 +16804,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 381,
+      "misses": 382,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -16802,7 +16881,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 183,
+      "misses": 184,
       "missing": [
         "model_match"
       ],
@@ -16876,7 +16955,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 154,
+      "misses": 155,
       "missing": [
         "model_match",
         "interior_black"
@@ -16951,7 +17030,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 216,
+      "misses": 217,
       "missing": [
         "powertrain_match",
         "exterior_black"
@@ -17026,7 +17105,82 @@
         "vin": "VERBRAUCHSANGABEN",
         "year": null
       },
-      "misses": 228,
+      "misses": 229,
+      "missing": [
+        "model_match",
+        "powertrain_match"
+      ],
+      "removed": false,
+      "status": "irrelevant"
+    },
+    "range-rover-l460-d350-autobiography-2026:autoscout24:25c5453c-b0b2-4e94-b9b7-75c7878a638a": {
+      "last_seen_at": "2026-12-04T08:37:40Z",
+      "listing": {
+        "advertised_price": 2117,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://prod.pictures.autoscout24.net/listing-images/25c5453c-b0b2-4e94-b9b7-75c7878a638a_59312a4d-0ba2-47c2-b659-89dc5e5b08b5.jpg/1920x1080.jpg",
+        "in_stock": {
+          "source_text": null,
+          "value": null
+        },
+        "interior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "is_new": {
+          "source_text": "used",
+          "value": false
+        },
+        "listing_id": "25c5453c-b0b2-4e94-b9b7-75c7878a638a",
+        "location": "GOES",
+        "mileage_km": null,
+        "model_match": {
+          "source_text": "Range Rover Sport",
+          "value": false
+        },
+        "powertrain_match": {
+          "source_text": "P460e",
+          "value": false
+        },
+        "price_currency": "EUR",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "unknown",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "autoscout24",
+        "source_market": "europe",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "range-rover-l460-d350-autobiography-2026",
+        "target_name": "Range Rover L460 D350 Autobiography 2026",
+        "title": "Land Rover for € 2,117",
+        "top_trim": {
+          "source_text": null,
+          "value": null
+        },
+        "url": "https://www.autoscout24.com/offers/land-rover-range-rover-sport-3-0-p460e-dynamic-se-phev-l-softclose-l-23-inch-v-electric-gasoline-grey-cat_ma15641mo18555-25c5453c-b0b2-4e94-b9b7-75c7878a638a",
+        "vin": null,
+        "year": null
+      },
+      "misses": 0,
       "missing": [
         "model_match",
         "powertrain_match"
@@ -17101,7 +17255,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 14,
+      "misses": 15,
       "missing": [
         "powertrain_match",
         "exterior_black"
@@ -17176,7 +17330,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 92,
+      "misses": 93,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -17252,7 +17406,7 @@
         "vin": "UMFELDBELEUCHTUNG",
         "year": null
       },
-      "misses": 182,
+      "misses": 183,
       "missing": [
         "model_match",
         "exterior_black",
@@ -17328,7 +17482,7 @@
         "vin": null,
         "year": 2026
       },
-      "misses": 171,
+      "misses": 172,
       "missing": [
         "model_match",
         "interior_black"
@@ -17403,7 +17557,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 243,
+      "misses": 244,
       "missing": [
         "model_match"
       ],
@@ -17477,7 +17631,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 402,
+      "misses": 403,
       "missing": [
         "model_match",
         "interior_black"
@@ -17552,7 +17706,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 4,
+      "misses": 5,
       "missing": [
         "model_match"
       ],
@@ -17560,7 +17714,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:autoscout24:32c64596-4eec-42a9-87c8-916533a64ca3": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 168900,
         "cash_price": null,
@@ -17700,7 +17854,7 @@
         "vin": "SALZB2BS8TH012942",
         "year": null
       },
-      "misses": 247,
+      "misses": 248,
       "missing": [
         "model_match",
         "interior_black"
@@ -17775,7 +17929,7 @@
         "vin": "LADERAUMABDECKUNG",
         "year": null
       },
-      "misses": 144,
+      "misses": 145,
       "missing": [
         "model_match",
         "interior_black"
@@ -17850,7 +18004,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 393,
+      "misses": 394,
       "missing": [
         "model_match",
         "interior_black"
@@ -17859,7 +18013,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:autoscout24:39120bd3-7e23-4d6e-9699-f6a9875dee6e": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 185095,
         "cash_price": null,
@@ -18004,7 +18158,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 47,
+      "misses": 48,
       "missing": [
         "model_match",
         "interior_black"
@@ -18079,7 +18233,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 325,
+      "misses": 326,
       "missing": [
         "model_match"
       ],
@@ -18153,7 +18307,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 97,
+      "misses": 98,
       "missing": [
         "model_match",
         "powertrain_match"
@@ -18228,7 +18382,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 2,
+      "misses": 3,
       "missing": [
         "model_match",
         "interior_black"
@@ -18303,7 +18457,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 118,
+      "misses": 119,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -18380,7 +18534,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 181,
+      "misses": 182,
       "missing": [
         "model_match"
       ],
@@ -18454,7 +18608,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 24,
+      "misses": 25,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -18530,7 +18684,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 420,
+      "misses": 421,
       "missing": [
         "powertrain_match",
         "interior_black"
@@ -18605,7 +18759,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 251,
+      "misses": 252,
       "missing": [
         "model_match",
         "interior_black"
@@ -18680,7 +18834,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 323,
+      "misses": 324,
       "missing": [
         "model_match",
         "powertrain_match"
@@ -18755,7 +18909,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 212,
+      "misses": 213,
       "missing": [
         "powertrain_match",
         "exterior_black"
@@ -18830,10 +18984,84 @@
         "vin": null,
         "year": null
       },
-      "misses": 420,
+      "misses": 421,
       "missing": [
         "powertrain_match",
         "exterior_black",
+        "interior_black"
+      ],
+      "removed": false,
+      "status": "irrelevant"
+    },
+    "range-rover-l460-d350-autobiography-2026:autoscout24:4b359aab-f5b3-4c16-9c75-962063504be7": {
+      "last_seen_at": "2026-12-04T08:37:40Z",
+      "listing": {
+        "advertised_price": 154950,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://prod.pictures.autoscout24.net/listing-images/4b359aab-f5b3-4c16-9c75-962063504be7_6a30c77b-633b-4209-ad2e-6d96a2922116.jpg/1920x1080.jpg",
+        "in_stock": {
+          "source_text": null,
+          "value": null
+        },
+        "interior_black": {
+          "source_text": "mirror",
+          "value": false
+        },
+        "is_new": {
+          "source_text": null,
+          "value": null
+        },
+        "listing_id": "4b359aab-f5b3-4c16-9c75-962063504be7",
+        "location": "Berlin",
+        "mileage_km": 292,
+        "model_match": {
+          "source_text": "Land Rover Range Rover",
+          "value": true
+        },
+        "powertrain_match": {
+          "source_text": "D350",
+          "value": true
+        },
+        "price_currency": "EUR",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "europe",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "autoscout24",
+        "source_market": "europe",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "range-rover-l460-d350-autobiography-2026",
+        "target_name": "Range Rover L460 D350 Autobiography 2026",
+        "title": "Land Rover for € 154,950",
+        "top_trim": {
+          "source_text": null,
+          "value": null
+        },
+        "url": "https://www.autoscout24.com/offers/land-rover-range-rover-d350-hse-27my-360-cam-acc-cam-led-sd-diesel-green-cat_ma15641mo15793-4b359aab-f5b3-4c16-9c75-962063504be7",
+        "vin": null,
+        "year": null
+      },
+      "misses": 0,
+      "missing": [
         "interior_black"
       ],
       "removed": false,
@@ -18906,7 +19134,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 308,
+      "misses": 309,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -18982,7 +19210,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 1,
+      "misses": 2,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -19058,7 +19286,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "interior_black"
       ],
@@ -19132,7 +19360,7 @@
         "vin": "UMFELDBELEUCHTUNG",
         "year": null
       },
-      "misses": 358,
+      "misses": 359,
       "missing": [
         "exterior_black",
         "interior_black"
@@ -19207,7 +19435,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 111,
+      "misses": 112,
       "missing": [
         "model_match",
         "interior_black"
@@ -19282,7 +19510,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 93,
+      "misses": 94,
       "missing": [
         "interior_black"
       ],
@@ -19356,7 +19584,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 105,
+      "misses": 106,
       "missing": [
         "model_match",
         "interior_black"
@@ -19431,7 +19659,7 @@
         "vin": "LADERAUMABDECKUNG",
         "year": null
       },
-      "misses": 296,
+      "misses": 297,
       "missing": [
         "model_match",
         "exterior_black",
@@ -19507,7 +19735,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 20,
+      "misses": 21,
       "missing": [
         "interior_black"
       ],
@@ -19581,7 +19809,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 356,
+      "misses": 357,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -19657,7 +19885,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 114,
+      "misses": 115,
       "missing": [
         "model_match",
         "exterior_black",
@@ -19733,7 +19961,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 205,
+      "misses": 206,
       "missing": [
         "model_match",
         "interior_black"
@@ -19808,7 +20036,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 111,
+      "misses": 112,
       "missing": [
         "interior_black"
       ],
@@ -19816,7 +20044,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:autoscout24:6b2f9353-82ce-4f17-a4ff-66e56e22bff5": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 168900,
         "cash_price": null,
@@ -19956,7 +20184,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 271,
+      "misses": 272,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -20032,7 +20260,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 178,
+      "misses": 179,
       "missing": [
         "model_match",
         "interior_black"
@@ -20041,7 +20269,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:autoscout24:6ed95e4a-05d6-43a3-92e8-aaeff7216c07": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 154900,
         "cash_price": null,
@@ -20181,7 +20409,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 119,
+      "misses": 120,
       "missing": [
         "model_match"
       ],
@@ -20255,7 +20483,7 @@
         "vin": "KUNSTLEDERLENKRAD",
         "year": null
       },
-      "misses": 402,
+      "misses": 403,
       "missing": [
         "model_match",
         "exterior_black",
@@ -20331,7 +20559,7 @@
         "vin": "VERBRAUCHSANGABEN",
         "year": null
       },
-      "misses": 120,
+      "misses": 121,
       "missing": [
         "model_match",
         "interior_black"
@@ -20406,7 +20634,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 288,
+      "misses": 289,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -20483,7 +20711,7 @@
         "vin": "UMFELDBELEUCHTUNG",
         "year": null
       },
-      "misses": 34,
+      "misses": 35,
       "missing": [
         "exterior_black",
         "interior_black"
@@ -20492,7 +20720,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:autoscout24:75a44393-e18b-422b-a42f-87c253821925": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 183490,
         "cash_price": null,
@@ -20632,7 +20860,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 424,
+      "misses": 425,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -20708,7 +20936,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 65,
+      "misses": 66,
       "missing": [
         "model_match",
         "interior_black"
@@ -20783,7 +21011,7 @@
         "vin": "LADERAUMABDECKUNG",
         "year": null
       },
-      "misses": 409,
+      "misses": 410,
       "missing": [
         "model_match"
       ],
@@ -20857,7 +21085,7 @@
         "vin": "UMFELDBELEUCHTUNG",
         "year": null
       },
-      "misses": 286,
+      "misses": 287,
       "missing": [
         "model_match",
         "exterior_black",
@@ -20933,7 +21161,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 17,
+      "misses": 18,
       "missing": [
         "model_match",
         "interior_black"
@@ -21008,7 +21236,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 63,
+      "misses": 64,
       "missing": [
         "model_match"
       ],
@@ -21082,7 +21310,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 320,
+      "misses": 321,
       "missing": [
         "exterior_black",
         "interior_black"
@@ -21157,7 +21385,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 242,
+      "misses": 243,
       "missing": [
         "model_match"
       ],
@@ -21231,7 +21459,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 122,
+      "misses": 123,
       "missing": [
         "model_match",
         "interior_black"
@@ -21306,7 +21534,7 @@
         "vin": "UMFELDBELEUCHTUNG",
         "year": null
       },
-      "misses": 114,
+      "misses": 115,
       "missing": [
         "model_match",
         "exterior_black",
@@ -21382,7 +21610,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 375,
+      "misses": 376,
       "missing": [
         "model_match",
         "interior_black"
@@ -21457,7 +21685,7 @@
         "vin": "UMFELDBELEUCHTUNG",
         "year": null
       },
-      "misses": 147,
+      "misses": 148,
       "missing": [
         "exterior_black",
         "interior_black"
@@ -21532,7 +21760,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 408,
+      "misses": 409,
       "missing": [
         "model_match",
         "interior_black"
@@ -21607,7 +21835,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 216,
+      "misses": 217,
       "missing": [
         "exterior_black",
         "interior_black"
@@ -21616,7 +21844,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:autoscout24:9100a1aa-6ac0-4136-8058-8cd335b31279": {
-      "last_seen_at": "2026-12-02T10:53:03Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 54950,
         "cash_price": null,
@@ -21682,7 +21910,7 @@
         "vin": null,
         "year": 2026
       },
-      "misses": 1,
+      "misses": 0,
       "missing": [
         "model_match",
         "interior_black"
@@ -21757,7 +21985,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 37,
+      "misses": 38,
       "missing": [
         "model_match"
       ],
@@ -21831,7 +22059,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 403,
+      "misses": 404,
       "missing": [
         "model_match",
         "interior_black"
@@ -21906,7 +22134,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 353,
+      "misses": 354,
       "missing": [
         "model_match",
         "exterior_black",
@@ -21982,7 +22210,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 111,
+      "misses": 112,
       "missing": [
         "model_match",
         "interior_black"
@@ -22057,7 +22285,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 382,
+      "misses": 383,
       "missing": [
         "model_match",
         "interior_black"
@@ -22132,7 +22360,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 37,
+      "misses": 38,
       "missing": [
         "exterior_black",
         "interior_black"
@@ -22207,7 +22435,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 200,
+      "misses": 201,
       "missing": [
         "model_match",
         "interior_black"
@@ -22282,7 +22510,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 130,
+      "misses": 131,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -22292,7 +22520,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:autoscout24:a38f2de1-d1c1-44a3-9650-9ed6171e3554": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 186000,
         "cash_price": null,
@@ -22433,7 +22661,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 310,
+      "misses": 311,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -22443,7 +22671,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:autoscout24:a60d7b25-286f-42ee-b7bd-27a9f7daedea": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 189000,
         "cash_price": null,
@@ -22583,7 +22811,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 422,
+      "misses": 423,
       "missing": [
         "exterior_black",
         "interior_black"
@@ -22658,7 +22886,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 199,
+      "misses": 200,
       "missing": [
         "model_match",
         "interior_black"
@@ -22733,7 +22961,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 97,
+      "misses": 98,
       "missing": [
         "interior_black"
       ],
@@ -22807,7 +23035,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 157,
+      "misses": 158,
       "missing": [
         "model_match",
         "interior_black"
@@ -22882,7 +23110,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 408,
+      "misses": 409,
       "missing": [
         "model_match"
       ],
@@ -22956,7 +23184,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 261,
+      "misses": 262,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -23032,7 +23260,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 13,
+      "misses": 14,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -23108,7 +23336,7 @@
         "vin": "VERBRAUCHSANGABEN",
         "year": null
       },
-      "misses": 414,
+      "misses": 415,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -23184,7 +23412,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 144,
+      "misses": 145,
       "missing": [
         "model_match",
         "interior_black"
@@ -23259,7 +23487,7 @@
         "vin": "SCHRAUBENFEDERUNG",
         "year": null
       },
-      "misses": 59,
+      "misses": 60,
       "missing": [
         "model_match",
         "interior_black"
@@ -23334,7 +23562,7 @@
         "vin": "LADERAUMABDECKUNG",
         "year": null
       },
-      "misses": 312,
+      "misses": 313,
       "missing": [
         "interior_black"
       ],
@@ -23408,7 +23636,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 140,
+      "misses": 141,
       "missing": [
         "model_match"
       ],
@@ -23482,7 +23710,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 214,
+      "misses": 215,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -23558,7 +23786,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 176,
+      "misses": 177,
       "missing": [
         "interior_black"
       ],
@@ -23632,7 +23860,7 @@
         "vin": "VERBRAUCHSANGABEN",
         "year": null
       },
-      "misses": 369,
+      "misses": 370,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -23708,7 +23936,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 2,
+      "misses": 3,
       "missing": [
         "powertrain_match"
       ],
@@ -23782,7 +24010,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 256,
+      "misses": 257,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -23858,7 +24086,7 @@
         "vin": null,
         "year": 2026
       },
-      "misses": 148,
+      "misses": 149,
       "missing": [
         "model_match",
         "interior_black"
@@ -23933,7 +24161,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 145,
+      "misses": 146,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -24009,7 +24237,7 @@
         "vin": "VERBRAUCHSANGABEN",
         "year": null
       },
-      "misses": 1,
+      "misses": 2,
       "missing": [
         "model_match"
       ],
@@ -24083,7 +24311,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 259,
+      "misses": 260,
       "missing": [
         "exterior_black",
         "interior_black"
@@ -24158,7 +24386,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 34,
+      "misses": 35,
       "missing": [
         "model_match",
         "interior_black"
@@ -24233,7 +24461,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 423,
+      "misses": 424,
       "missing": [
         "powertrain_match",
         "interior_black"
@@ -24308,7 +24536,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 5,
+      "misses": 6,
       "missing": [
         "powertrain_match"
       ],
@@ -24382,7 +24610,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": 2027
       },
-      "misses": 126,
+      "misses": 127,
       "missing": [
         "model_match",
         "year",
@@ -24458,7 +24686,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 323,
+      "misses": 324,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -24534,7 +24762,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 435,
+      "misses": 436,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -24611,7 +24839,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 226,
+      "misses": 227,
       "missing": [
         "model_match",
         "exterior_black",
@@ -24687,7 +24915,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 2,
+      "misses": 3,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -24697,7 +24925,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:autoscout24:d44be0a5-4b45-43f6-9c6a-460da430bc75": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 177310,
         "cash_price": null,
@@ -24838,7 +25066,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": 2027
       },
-      "misses": 170,
+      "misses": 171,
       "missing": [
         "model_match",
         "year",
@@ -24914,7 +25142,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 116,
+      "misses": 117,
       "missing": [
         "model_match"
       ],
@@ -24988,7 +25216,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 36,
+      "misses": 37,
       "missing": [
         "interior_black"
       ],
@@ -24996,7 +25224,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:autoscout24:de0f2b8e-c6d6-4aa6-9ad0-293314625c7a": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 158888,
         "cash_price": null,
@@ -25137,7 +25365,7 @@
         "vin": "SCHRAUBENFEDERUNG",
         "year": null
       },
-      "misses": 252,
+      "misses": 253,
       "missing": [
         "model_match",
         "interior_black"
@@ -25146,7 +25374,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:autoscout24:dffe155f-c44e-4070-98d5-032b644c7d15": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 165900,
         "cash_price": null,
@@ -25220,7 +25448,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:autoscout24:e1e5957b-8d73-469e-a7c5-b0a79fa71e6f": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 169900,
         "cash_price": null,
@@ -25365,7 +25593,7 @@
         "vin": "UMFELDBELEUCHTUNG",
         "year": null
       },
-      "misses": 84,
+      "misses": 85,
       "missing": [
         "model_match",
         "interior_black"
@@ -25440,7 +25668,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 135,
+      "misses": 136,
       "missing": [
         "model_match"
       ],
@@ -25514,7 +25742,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 150,
+      "misses": 151,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -25590,7 +25818,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 244,
+      "misses": 245,
       "missing": [
         "model_match"
       ],
@@ -25664,7 +25892,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 7,
+      "misses": 8,
       "missing": [
         "model_match"
       ],
@@ -25738,7 +25966,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 110,
+      "misses": 111,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -25814,7 +26042,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 420,
+      "misses": 421,
       "missing": [
         "model_match",
         "interior_black"
@@ -25889,7 +26117,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 334,
+      "misses": 335,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -25966,7 +26194,7 @@
         "vin": "SAL1A2B90TA658188",
         "year": null
       },
-      "misses": 333,
+      "misses": 334,
       "missing": [
         "model_match"
       ],
@@ -26040,7 +26268,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 318,
+      "misses": 319,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -26117,7 +26345,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 112,
+      "misses": 113,
       "missing": [
         "exterior_black"
       ],
@@ -26191,7 +26419,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 242,
+      "misses": 243,
       "missing": [
         "exterior_black",
         "interior_black"
@@ -26266,7 +26494,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 408,
+      "misses": 409,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -26342,7 +26570,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 253,
+      "misses": 254,
       "missing": [
         "exterior_black",
         "interior_black"
@@ -26417,7 +26645,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 408,
+      "misses": 409,
       "missing": [
         "model_match"
       ],
@@ -26491,7 +26719,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 424,
+      "misses": 425,
       "missing": [
         "year",
         "exterior_black",
@@ -26569,7 +26797,7 @@
         "vin": "LADERAUMABDECKUNG",
         "year": null
       },
-      "misses": 201,
+      "misses": 202,
       "missing": [
         "model_match"
       ],
@@ -26643,7 +26871,7 @@
         "vin": "UMFELDBELEUCHTUNG",
         "year": null
       },
-      "misses": 396,
+      "misses": 397,
       "missing": [
         "exterior_black",
         "interior_black"
@@ -26652,7 +26880,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:autoscout24:feb326be-9d97-4f7a-ae3e-3972cf6a8c5b": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 153480,
         "cash_price": null,
@@ -26792,7 +27020,7 @@
         "vin": "FAHRWERKSREGELUNG",
         "year": null
       },
-      "misses": 54,
+      "misses": 55,
       "missing": [
         "model_match",
         "interior_black"
@@ -35346,7 +35574,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:drom:126142858": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 23600000,
         "cash_price": null,
@@ -35403,7 +35631,7 @@
         },
         "target_id": "range-rover-l460-d350-autobiography-2026",
         "target_name": "Range Rover L460 D350 Autobiography 2026",
-        "title": "Продажа Land Rover Range Rover 2026, 23 600 000 руб",
+        "title": "Продажа Ленд Ровер Рендж Ровер 2026, 23 600 000 руб",
         "top_trim": {
           "source_text": "Autobiography",
           "value": true
@@ -36104,6 +36332,82 @@
       "removed": false,
       "status": "irrelevant"
     },
+    "range-rover-l460-d350-autobiography-2026:drom:169875753": {
+      "last_seen_at": "2026-12-04T08:37:40Z",
+      "listing": {
+        "advertised_price": 23990000,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": "Белгравия Грин",
+          "value": false
+        },
+        "image_url": "https://s.auto.drom.ru/photo/v2/ZqLxujga4LLJyDhiaXSZO08sHZrAp7H9vWzALXhuUPOScBEnZrzCUgsk2dJluLUfkQ6-GC0crR_2GL5a/ttn.jpg",
+        "in_stock": {
+          "source_text": "под заказ",
+          "value": false
+        },
+        "interior_black": {
+          "source_text": "Caraway",
+          "value": false
+        },
+        "is_new": {
+          "source_text": "с пробегом",
+          "value": false
+        },
+        "listing_id": "169875753",
+        "location": "Москва",
+        "mileage_km": null,
+        "model_match": {
+          "source_text": "Range Rover",
+          "value": true
+        },
+        "powertrain_match": {
+          "source_text": "D350",
+          "value": true
+        },
+        "price_currency": "RUB",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "russia",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "drom",
+        "source_market": "russia",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "range-rover-l460-d350-autobiography-2026",
+        "target_name": "Range Rover L460 D350 Autobiography 2026",
+        "title": "Продажа Ленд Ровер Рендж Ровер 2026, 23 990 000 руб",
+        "top_trim": {
+          "source_text": "Autobiography",
+          "value": true
+        },
+        "url": "https://auto.drom.ru/moscow/land_rover/range_rover/169875753.html",
+        "vin": null,
+        "year": 2026
+      },
+      "misses": 0,
+      "missing": [
+        "exterior_black",
+        "interior_black",
+        "in_stock"
+      ],
+      "removed": false,
+      "status": "irrelevant"
+    },
     "range-rover-l460-d350-autobiography-2026:drom:179264366": {
       "last_seen_at": "2026-09-09T09:47:30Z",
       "listing": {
@@ -36258,7 +36562,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:drom:193030565": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 23750000,
         "cash_price": null,
@@ -36315,7 +36619,7 @@
         },
         "target_id": "range-rover-l460-d350-autobiography-2026",
         "target_name": "Range Rover L460 D350 Autobiography 2026",
-        "title": "Продажа Land Rover Range Rover 2026, 23 750 000 руб",
+        "title": "Продажа Ленд Ровер Рендж Ровер 2026, 23 750 000 руб",
         "top_trim": {
           "source_text": "Autobiography",
           "value": true
@@ -37237,6 +37541,82 @@
       "removed": false,
       "status": "irrelevant"
     },
+    "range-rover-l460-d350-autobiography-2026:drom:253679783": {
+      "last_seen_at": "2026-12-04T08:37:40Z",
+      "listing": {
+        "advertised_price": 24990000,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://s.auto.drom.ru/photo/v2/C6AFhWYiGnfjFUiK-mVoL96S-ZRLrK9cUrVHMWs7SHn7Tw0IsWVKBwQ0lSiT8quNQJwTBncpYt7ydnXy/ttn.jpg",
+        "in_stock": {
+          "source_text": "В наличии",
+          "value": true
+        },
+        "interior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "is_new": {
+          "source_text": "с пробегом",
+          "value": false
+        },
+        "listing_id": "253679783",
+        "location": "Москва",
+        "mileage_km": 22,
+        "model_match": {
+          "source_text": "Range Rover",
+          "value": true
+        },
+        "powertrain_match": {
+          "source_text": "D350",
+          "value": true
+        },
+        "price_currency": "RUB",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "russia",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "drom",
+        "source_market": "russia",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "range-rover-l460-d350-autobiography-2026",
+        "target_name": "Range Rover L460 D350 Autobiography 2026",
+        "title": "Продажа Ленд Ровер Рендж Ровер 2026, 24 990 000 руб",
+        "top_trim": {
+          "source_text": "Autobiography",
+          "value": true
+        },
+        "url": "https://auto.drom.ru/spb/land_rover/range_rover/253679783.html",
+        "vin": null,
+        "year": 2026
+      },
+      "misses": 0,
+      "missing": [
+        "rear_seat_entertainment",
+        "exterior_black",
+        "interior_black"
+      ],
+      "removed": false,
+      "status": "candidate"
+    },
     "range-rover-l460-d350-autobiography-2026:drom:255281937": {
       "last_seen_at": "2026-11-28T18:58:58Z",
       "listing": {
@@ -37538,7 +37918,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:drom:265818257": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 21190000,
         "cash_price": null,
@@ -40702,7 +41082,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:drom:391658634": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 23750000,
         "cash_price": null,
@@ -40759,7 +41139,7 @@
         },
         "target_id": "range-rover-l460-d350-autobiography-2026",
         "target_name": "Range Rover L460 D350 Autobiography 2026",
-        "title": "Продажа Ленд Ровер Рендж Ровер 2026, 23 750 000 руб",
+        "title": "Продажа Land Rover Range Rover 2026, 23 750 000 руб",
         "top_trim": {
           "source_text": "Autobiography",
           "value": true
@@ -43729,7 +44109,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:drom:526770853": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 25350000,
         "cash_price": null,
@@ -43786,7 +44166,7 @@
         },
         "target_id": "range-rover-l460-d350-autobiography-2026",
         "target_name": "Range Rover L460 D350 Autobiography 2026",
-        "title": "Продажа Land Rover Range Rover 2026, 25 350 000 руб",
+        "title": "Продажа Ленд Ровер Рендж Ровер 2026, 25 350 000 руб",
         "top_trim": {
           "source_text": "Autobiography",
           "value": true
@@ -44798,7 +45178,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:drom:566650327": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 22190000,
         "cash_price": null,
@@ -44829,7 +45209,7 @@
         "location": "Москва",
         "mileage_km": null,
         "model_match": {
-          "source_text": "Land Rover Range Rover",
+          "source_text": "Range Rover",
           "value": true
         },
         "powertrain_match": {
@@ -44855,7 +45235,7 @@
         },
         "target_id": "range-rover-l460-d350-autobiography-2026",
         "target_name": "Range Rover L460 D350 Autobiography 2026",
-        "title": "Продажа Land Rover Range Rover 2026, 22 190 000 руб",
+        "title": "Продажа Ленд Ровер Рендж Ровер 2026, 22 190 000 руб",
         "top_trim": {
           "source_text": "Autobiography",
           "value": true
@@ -45329,7 +45709,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:drom:592000686": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 21170000,
         "cash_price": null,
@@ -45360,7 +45740,7 @@
         "location": "Москва",
         "mileage_km": null,
         "model_match": {
-          "source_text": "Land Rover Range Rover",
+          "source_text": "Range Rover",
           "value": true
         },
         "powertrain_match": {
@@ -45386,7 +45766,7 @@
         },
         "target_id": "range-rover-l460-d350-autobiography-2026",
         "target_name": "Range Rover L460 D350 Autobiography 2026",
-        "title": "Продажа Land Rover Range Rover 2026, 21 170 000 руб",
+        "title": "Продажа Ленд Ровер Рендж Ровер 2026, 21 170 000 руб",
         "top_trim": {
           "source_text": "Autobiography",
           "value": true
@@ -45627,6 +46007,83 @@
       ],
       "removed": false,
       "status": "irrelevant"
+    },
+    "range-rover-l460-d350-autobiography-2026:drom:598884910": {
+      "last_seen_at": "2026-12-04T08:37:40Z",
+      "listing": {
+        "advertised_price": 24490000,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://s.auto.drom.ru/photo/v2/qGkkyV1G80nn19COawyctSA6xlAbMDDQMH2i5R4pXG7Y4Pk4jGx_41nfIcTI3LP8jxlNwlrPbKatXHaF/ttn.jpg",
+        "in_stock": {
+          "source_text": "В наличии",
+          "value": true
+        },
+        "interior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "is_new": {
+          "source_text": "с пробегом",
+          "value": false
+        },
+        "listing_id": "598884910",
+        "location": "Москва",
+        "mileage_km": null,
+        "model_match": {
+          "source_text": "Land Rover Range Rover",
+          "value": true
+        },
+        "powertrain_match": {
+          "source_text": "D350",
+          "value": true
+        },
+        "price_currency": "RUB",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "russia",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "drom",
+        "source_market": "russia",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "range-rover-l460-d350-autobiography-2026",
+        "target_name": "Range Rover L460 D350 Autobiography 2026",
+        "title": "Продажа Ленд Ровер Рендж Ровер 2026, 24 490 000 руб",
+        "top_trim": {
+          "source_text": "Autobiography",
+          "value": true
+        },
+        "url": "https://auto.drom.ru/spb/land_rover/range_rover/598884910.html",
+        "vin": null,
+        "year": 2026
+      },
+      "misses": 0,
+      "missing": [
+        "rear_seat_entertainment",
+        "exterior_black",
+        "interior_black",
+        "mileage"
+      ],
+      "removed": false,
+      "status": "candidate"
     },
     "range-rover-l460-d350-autobiography-2026:drom:599128047": {
       "last_seen_at": "2026-12-01T11:51:00Z",
@@ -47733,9 +48190,9 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:drom:666191546": {
-      "last_seen_at": "2026-11-07T18:50:39Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
-        "advertised_price": 19999000,
+        "advertised_price": 18999000,
         "cash_price": null,
         "commercial_recycling_fee_status": null,
         "dcc": {
@@ -47764,8 +48221,8 @@
         "location": "Москва",
         "mileage_km": null,
         "model_match": {
-          "source_text": "Range Rover Sport",
-          "value": false
+          "source_text": "Land Rover Range Rover",
+          "value": true
         },
         "powertrain_match": {
           "source_text": null,
@@ -47790,7 +48247,7 @@
         },
         "target_id": "range-rover-l460-d350-autobiography-2026",
         "target_name": "Range Rover L460 D350 Autobiography 2026",
-        "title": "Продажа Land Rover Range Rover 2026, 19 999 000 руб",
+        "title": "Продажа Ленд Ровер Рендж Ровер 2026, 18 999 000 руб",
         "top_trim": {
           "source_text": null,
           "value": null
@@ -47801,7 +48258,6 @@
       },
       "misses": 0,
       "missing": [
-        "model_match",
         "exterior_black",
         "interior_black"
       ],
@@ -47962,7 +48418,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:drom:670574912": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 23100000,
         "cash_price": null,
@@ -48019,7 +48475,7 @@
         },
         "target_id": "range-rover-l460-d350-autobiography-2026",
         "target_name": "Range Rover L460 D350 Autobiography 2026",
-        "title": "Продажа Land Rover Range Rover 2026, 23 100 000 руб",
+        "title": "Продажа Ленд Ровер Рендж Ровер 2026, 23 100 000 руб",
         "top_trim": {
           "source_text": "Autobiography",
           "value": true
@@ -48034,6 +48490,81 @@
         "exterior_black",
         "interior_black",
         "in_stock"
+      ],
+      "removed": false,
+      "status": "irrelevant"
+    },
+    "range-rover-l460-d350-autobiography-2026:drom:675998970": {
+      "last_seen_at": "2026-12-04T08:37:40Z",
+      "listing": {
+        "advertised_price": 28900000,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": "Santorini Black (черный металлик)",
+          "value": true
+        },
+        "image_url": "https://s.auto.drom.ru/photo/v2/Rf442KV85Gs41uKiTYwXOGo-iXmjx53vmVtsS8O_EwTdX-BnVcERso5bwsHzYfYffxZY3UmPPE8TBrgh/ttn.jpg",
+        "in_stock": {
+          "source_text": "в салоне",
+          "value": true
+        },
+        "interior_black": {
+          "source_text": "(глубокий гранатовый) Сиденья Deep Garne",
+          "value": false
+        },
+        "is_new": {
+          "source_text": "с пробегом",
+          "value": false
+        },
+        "listing_id": "675998970",
+        "location": "Москва",
+        "mileage_km": null,
+        "model_match": {
+          "source_text": "LAND ROVER RANGE ROVER",
+          "value": true
+        },
+        "powertrain_match": {
+          "source_text": "P530",
+          "value": false
+        },
+        "price_currency": "RUB",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "russia",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "drom",
+        "source_market": "russia",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "range-rover-l460-d350-autobiography-2026",
+        "target_name": "Range Rover L460 D350 Autobiography 2026",
+        "title": "Продажа Ленд Ровер Рендж Ровер 2026, 28 900 000 руб",
+        "top_trim": {
+          "source_text": "Autobiography",
+          "value": true
+        },
+        "url": "https://auto.drom.ru/novosibirsk/land_rover/range_rover/675998970.html",
+        "vin": null,
+        "year": 2026
+      },
+      "misses": 0,
+      "missing": [
+        "powertrain_match",
+        "interior_black"
       ],
       "removed": false,
       "status": "irrelevant"
@@ -48189,7 +48720,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:drom:685445329": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 22600000,
         "cash_price": null,
@@ -48492,7 +49023,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:drom:689948800": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 22980000,
         "cash_price": null,
@@ -48798,7 +49329,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:drom:700774115": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 22980000,
         "cash_price": null,
@@ -49405,7 +49936,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:drom:745256656": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 27370000,
         "cash_price": null,
@@ -50994,7 +51525,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:drom:810436864": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 22190000,
         "cash_price": null,
@@ -51025,7 +51556,7 @@
         "location": "Москва",
         "mileage_km": 15,
         "model_match": {
-          "source_text": "Range Rover",
+          "source_text": "Land Rover Range Rover",
           "value": true
         },
         "powertrain_match": {
@@ -51051,7 +51582,7 @@
         },
         "target_id": "range-rover-l460-d350-autobiography-2026",
         "target_name": "Range Rover L460 D350 Autobiography 2026",
-        "title": "Продажа Ленд Ровер Рендж Ровер 2026, 22 190 000 руб",
+        "title": "Продажа Land Rover Range Rover 2026, 22 190 000 руб",
         "top_trim": {
           "source_text": "Autobiography",
           "value": true
@@ -51523,7 +52054,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:drom:828489152": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 22950000,
         "cash_price": null,
@@ -52579,7 +53110,7 @@
       "status": "irrelevant"
     },
     "range-rover-l460-d350-autobiography-2026:drom:912260701": {
-      "last_seen_at": "2026-12-03T13:24:08Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
         "advertised_price": 22950000,
         "cash_price": null,
@@ -53708,7 +54239,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "powertrain_match",
         "year",
@@ -53786,7 +54317,7 @@
         "vin": null,
         "year": 2021
       },
-      "misses": 68,
+      "misses": 69,
       "missing": [
         "year",
         "exterior_black"
@@ -53861,7 +54392,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 294,
+      "misses": 295,
       "missing": [
         "powertrain_match",
         "year",
@@ -53939,7 +54470,7 @@
         "vin": null,
         "year": 2018
       },
-      "misses": 331,
+      "misses": 332,
       "missing": [
         "year",
         "exterior_black",
@@ -54015,7 +54546,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 25,
+      "misses": 26,
       "missing": [
         "powertrain_match",
         "year",
@@ -54093,7 +54624,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 25,
+      "misses": 26,
       "missing": [
         "powertrain_match",
         "year",
@@ -54171,7 +54702,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 118,
+      "misses": 119,
       "missing": [
         "powertrain_match",
         "year",
@@ -54248,7 +54779,7 @@
         "vin": null,
         "year": 2017
       },
-      "misses": 20,
+      "misses": 21,
       "missing": [
         "year",
         "exterior_black",
@@ -54325,7 +54856,7 @@
         "vin": null,
         "year": 2017
       },
-      "misses": 36,
+      "misses": 37,
       "missing": [
         "year",
         "exterior_black",
@@ -54402,7 +54933,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 323,
+      "misses": 324,
       "missing": [
         "powertrain_match",
         "year",
@@ -54479,7 +55010,7 @@
         "vin": null,
         "year": 2014
       },
-      "misses": 327,
+      "misses": 328,
       "missing": [
         "year",
         "exterior_black",
@@ -54555,7 +55086,7 @@
         "vin": null,
         "year": 2022
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "year",
         "exterior_black",
@@ -54631,7 +55162,7 @@
         "vin": null,
         "year": 2025
       },
-      "misses": 314,
+      "misses": 315,
       "missing": [
         "powertrain_match",
         "year",
@@ -54708,7 +55239,7 @@
         "vin": "SALMF13488A281676",
         "year": 2008
       },
-      "misses": 167,
+      "misses": 168,
       "missing": [
         "year",
         "exterior_black",
@@ -54784,7 +55315,7 @@
         "vin": null,
         "year": 2018
       },
-      "misses": 306,
+      "misses": 307,
       "missing": [
         "year",
         "exterior_black",
@@ -54860,7 +55391,7 @@
         "vin": null,
         "year": 2021
       },
-      "misses": 229,
+      "misses": 230,
       "missing": [
         "year",
         "exterior_black"
@@ -54935,7 +55466,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 275,
+      "misses": 276,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -55016,7 +55547,7 @@
         "vin": "SALGS2SV1KA541058",
         "year": 2019
       },
-      "misses": 246,
+      "misses": 247,
       "missing": [
         "year",
         "exterior_black",
@@ -55092,7 +55623,7 @@
         "vin": null,
         "year": 2019
       },
-      "misses": 258,
+      "misses": 259,
       "missing": [
         "year",
         "exterior_black",
@@ -55169,7 +55700,7 @@
         "vin": null,
         "year": 2018
       },
-      "misses": 232,
+      "misses": 233,
       "missing": [
         "year",
         "exterior_black",
@@ -55246,7 +55777,7 @@
         "vin": null,
         "year": 2010
       },
-      "misses": 249,
+      "misses": 250,
       "missing": [
         "year",
         "exterior_black",
@@ -55322,7 +55853,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 263,
+      "misses": 264,
       "missing": [
         "powertrain_match",
         "year",
@@ -55399,7 +55930,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 140,
+      "misses": 141,
       "missing": [
         "powertrain_match",
         "year",
@@ -55476,7 +56007,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 19,
+      "misses": 20,
       "missing": [
         "powertrain_match",
         "year",
@@ -55554,7 +56085,7 @@
         "vin": null,
         "year": 2018
       },
-      "misses": 230,
+      "misses": 231,
       "missing": [
         "year",
         "exterior_black",
@@ -55631,7 +56162,7 @@
         "vin": null,
         "year": 2018
       },
-      "misses": 234,
+      "misses": 235,
       "missing": [
         "year",
         "exterior_black",
@@ -55707,7 +56238,7 @@
         "vin": null,
         "year": 2019
       },
-      "misses": 218,
+      "misses": 219,
       "missing": [
         "year",
         "exterior_black",
@@ -55784,7 +56315,7 @@
         "vin": null,
         "year": 2019
       },
-      "misses": 142,
+      "misses": 143,
       "missing": [
         "year",
         "exterior_black",
@@ -55860,7 +56391,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 196,
+      "misses": 197,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -55942,7 +56473,7 @@
         "vin": null,
         "year": 2006
       },
-      "misses": 166,
+      "misses": 167,
       "missing": [
         "year",
         "exterior_black",
@@ -56018,7 +56549,7 @@
         "vin": null,
         "year": 2018
       },
-      "misses": 191,
+      "misses": 192,
       "missing": [
         "year",
         "exterior_black",
@@ -56094,7 +56625,7 @@
         "vin": null,
         "year": 2019
       },
-      "misses": 182,
+      "misses": 183,
       "missing": [
         "year",
         "exterior_black"
@@ -56169,7 +56700,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 41,
+      "misses": 42,
       "missing": [
         "powertrain_match",
         "year",
@@ -56246,7 +56777,7 @@
         "vin": null,
         "year": 2018
       },
-      "misses": 157,
+      "misses": 158,
       "missing": [
         "year",
         "exterior_black",
@@ -56323,7 +56854,7 @@
         "vin": null,
         "year": 2018
       },
-      "misses": 8,
+      "misses": 9,
       "missing": [
         "year",
         "exterior_black",
@@ -56399,7 +56930,7 @@
         "vin": null,
         "year": 2018
       },
-      "misses": 2,
+      "misses": 3,
       "missing": [
         "year",
         "exterior_black",
@@ -56476,7 +57007,7 @@
         "vin": null,
         "year": 2017
       },
-      "misses": 119,
+      "misses": 120,
       "missing": [
         "year",
         "exterior_black",
@@ -56552,7 +57083,7 @@
         "vin": null,
         "year": 2018
       },
-      "misses": 118,
+      "misses": 119,
       "missing": [
         "year",
         "exterior_black",
@@ -56628,7 +57159,7 @@
         "vin": null,
         "year": 2018
       },
-      "misses": 83,
+      "misses": 84,
       "missing": [
         "year",
         "exterior_black",
@@ -56704,7 +57235,7 @@
         "vin": null,
         "year": 2019
       },
-      "misses": 41,
+      "misses": 42,
       "missing": [
         "year",
         "exterior_black",
@@ -56781,7 +57312,7 @@
         "vin": null,
         "year": 2024
       },
-      "misses": 24,
+      "misses": 25,
       "missing": [
         "powertrain_match",
         "year",
@@ -56859,7 +57390,7 @@
         "vin": "SALKABBW8SA292313",
         "year": 2024
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "year",
         "exterior_black",
@@ -56936,7 +57467,7 @@
         "vin": null,
         "year": 2011
       },
-      "misses": 25,
+      "misses": 26,
       "missing": [
         "year",
         "exterior_black",
@@ -57013,7 +57544,7 @@
         "vin": null,
         "year": 2024
       },
-      "misses": 33,
+      "misses": 34,
       "missing": [
         "powertrain_match",
         "year",
@@ -57091,7 +57622,7 @@
         "vin": null,
         "year": 2022
       },
-      "misses": 2,
+      "misses": 3,
       "missing": [
         "powertrain_match",
         "year",
@@ -57168,7 +57699,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "powertrain_match",
         "year",
@@ -57246,7 +57777,7 @@
         "vin": null,
         "year": 2014
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "year",
         "exterior_black",
@@ -57323,7 +57854,7 @@
         "vin": null,
         "year": 2022
       },
-      "misses": 19,
+      "misses": 20,
       "missing": [
         "powertrain_match",
         "year",
@@ -57401,7 +57932,7 @@
         "vin": null,
         "year": 2019
       },
-      "misses": 34,
+      "misses": 35,
       "missing": [
         "year",
         "exterior_black",
@@ -57477,7 +58008,7 @@
         "vin": null,
         "year": 2024
       },
-      "misses": 32,
+      "misses": 33,
       "missing": [
         "powertrain_match",
         "year",
@@ -57555,7 +58086,7 @@
         "vin": null,
         "year": 2018
       },
-      "misses": 27,
+      "misses": 28,
       "missing": [
         "year",
         "exterior_black",
@@ -57631,7 +58162,7 @@
         "vin": null,
         "year": 2022
       },
-      "misses": 2,
+      "misses": 3,
       "missing": [
         "powertrain_match",
         "year",
@@ -57709,7 +58240,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "powertrain_match",
         "year",
@@ -57787,7 +58318,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "powertrain_match",
         "year",
@@ -57865,7 +58396,7 @@
         "vin": null,
         "year": 2024
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "powertrain_match",
         "year",
@@ -57943,7 +58474,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "powertrain_match",
         "year",
@@ -58021,7 +58552,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "powertrain_match",
         "year",
@@ -58099,7 +58630,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "powertrain_match",
         "year",
@@ -58177,7 +58708,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "powertrain_match",
         "year",
@@ -58255,7 +58786,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "powertrain_match",
         "year",
@@ -58333,7 +58864,7 @@
         "vin": null,
         "year": 2019
       },
-      "misses": 12,
+      "misses": 13,
       "missing": [
         "year",
         "exterior_black",
@@ -58410,7 +58941,7 @@
         "vin": null,
         "year": 2019
       },
-      "misses": 8,
+      "misses": 9,
       "missing": [
         "year",
         "exterior_black",
@@ -58486,7 +59017,7 @@
         "vin": null,
         "year": 2021
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "year",
         "exterior_black",
@@ -58563,7 +59094,7 @@
         "vin": null,
         "year": 2018
       },
-      "misses": 1,
+      "misses": 2,
       "missing": [
         "year",
         "exterior_black",
@@ -58639,7 +59170,7 @@
         "vin": "SALKABB92RA216509",
         "year": 2024
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "powertrain_match",
         "year",
@@ -58717,7 +59248,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 188,
+      "misses": 189,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -58800,7 +59331,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 39,
+      "misses": 40,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -58883,7 +59414,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 26,
+      "misses": 27,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -58966,7 +59497,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 208,
+      "misses": 209,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -59049,7 +59580,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 170,
+      "misses": 171,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -59132,7 +59663,7 @@
         "vin": null,
         "year": 2018
       },
-      "misses": 7,
+      "misses": 8,
       "missing": [
         "model_match",
         "year",
@@ -59210,7 +59741,7 @@
         "vin": null,
         "year": 2022
       },
-      "misses": 9,
+      "misses": 10,
       "missing": [
         "model_match",
         "year",
@@ -59288,7 +59819,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 127,
+      "misses": 128,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -59371,7 +59902,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 87,
+      "misses": 88,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -59454,7 +59985,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 1,
+      "misses": 2,
       "missing": [
         "model_match",
         "year",
@@ -59531,7 +60062,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 190,
+      "misses": 191,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -59614,7 +60145,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 14,
+      "misses": 15,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -59697,7 +60228,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 64,
+      "misses": 65,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -59780,7 +60311,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 25,
+      "misses": 26,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -59863,7 +60394,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 157,
+      "misses": 158,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -59946,7 +60477,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 227,
+      "misses": 228,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -60029,7 +60560,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 229,
+      "misses": 230,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -60112,7 +60643,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 192,
+      "misses": 193,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -60195,7 +60726,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 224,
+      "misses": 225,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -60278,7 +60809,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 112,
+      "misses": 113,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -60361,7 +60892,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 176,
+      "misses": 177,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -60444,7 +60975,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 86,
+      "misses": 87,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -60527,7 +61058,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 235,
+      "misses": 236,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -60610,7 +61141,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 214,
+      "misses": 215,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -60693,7 +61224,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 165,
+      "misses": 166,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -60776,7 +61307,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 160,
+      "misses": 161,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -60859,7 +61390,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 184,
+      "misses": 185,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -60942,7 +61473,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 202,
+      "misses": 203,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -61025,7 +61556,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 182,
+      "misses": 183,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -61108,7 +61639,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 202,
+      "misses": 203,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -61191,7 +61722,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 176,
+      "misses": 177,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -61274,7 +61805,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 46,
+      "misses": 47,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -61357,7 +61888,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 239,
+      "misses": 240,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -61440,7 +61971,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 78,
+      "misses": 79,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -61523,7 +62054,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 205,
+      "misses": 206,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -61606,7 +62137,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 69,
+      "misses": 70,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -61689,7 +62220,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 212,
+      "misses": 213,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -61772,7 +62303,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 194,
+      "misses": 195,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -61855,7 +62386,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 213,
+      "misses": 214,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -61938,7 +62469,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 236,
+      "misses": 237,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -62021,7 +62552,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 233,
+      "misses": 234,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -62104,7 +62635,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 216,
+      "misses": 217,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -62187,7 +62718,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 233,
+      "misses": 234,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -62270,7 +62801,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 79,
+      "misses": 80,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -62353,7 +62884,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 190,
+      "misses": 191,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -62436,7 +62967,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 220,
+      "misses": 221,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -62519,7 +63050,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 229,
+      "misses": 230,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -62602,7 +63133,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 157,
+      "misses": 158,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -62685,7 +63216,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 90,
+      "misses": 91,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -62768,7 +63299,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 213,
+      "misses": 214,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -62851,7 +63382,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 166,
+      "misses": 167,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -62934,7 +63465,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 194,
+      "misses": 195,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -63017,7 +63548,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 200,
+      "misses": 201,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -63100,7 +63631,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 209,
+      "misses": 210,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -63183,7 +63714,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 144,
+      "misses": 145,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -63266,7 +63797,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 93,
+      "misses": 94,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -63349,7 +63880,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 187,
+      "misses": 188,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -63432,7 +63963,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 126,
+      "misses": 127,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -63515,7 +64046,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 120,
+      "misses": 121,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -63598,7 +64129,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 120,
+      "misses": 121,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -63681,7 +64212,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 203,
+      "misses": 204,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -63764,7 +64295,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 202,
+      "misses": 203,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -63847,7 +64378,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 158,
+      "misses": 159,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -63930,7 +64461,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 128,
+      "misses": 129,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -64013,7 +64544,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 180,
+      "misses": 181,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -64096,7 +64627,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 29,
+      "misses": 30,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -64179,7 +64710,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 185,
+      "misses": 186,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -64262,7 +64793,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 114,
+      "misses": 115,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -64345,7 +64876,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 61,
+      "misses": 62,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -64428,7 +64959,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 93,
+      "misses": 94,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -64511,7 +65042,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 169,
+      "misses": 170,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -64594,7 +65125,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 163,
+      "misses": 164,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -64677,7 +65208,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 68,
+      "misses": 69,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -64760,7 +65291,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 174,
+      "misses": 175,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -64843,7 +65374,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 143,
+      "misses": 144,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -64926,7 +65457,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 89,
+      "misses": 90,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -65009,7 +65540,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 175,
+      "misses": 176,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -65092,7 +65623,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 171,
+      "misses": 172,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -65175,7 +65706,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 67,
+      "misses": 68,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -65258,7 +65789,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 152,
+      "misses": 153,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -65275,9 +65806,9 @@
       "status": "candidate"
     },
     "range-rover-l460-d350-autobiography-2026:myauto:123490851": {
-      "last_seen_at": "2026-11-29T08:47:58Z",
+      "last_seen_at": "2026-12-04T08:37:40Z",
       "listing": {
-        "advertised_price": 25911,
+        "advertised_price": 25903,
         "cash_price": null,
         "commercial_recycling_fee_status": null,
         "dcc": {
@@ -65341,7 +65872,7 @@
         "vin": null,
         "year": 2015
       },
-      "misses": 2,
+      "misses": 0,
       "missing": [
         "model_match",
         "year",
@@ -65418,7 +65949,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 127,
+      "misses": 128,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -65501,7 +66032,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 73,
+      "misses": 74,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -65584,7 +66115,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 89,
+      "misses": 90,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -65667,7 +66198,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 158,
+      "misses": 159,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -65750,7 +66281,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 131,
+      "misses": 132,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -65833,7 +66364,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 161,
+      "misses": 162,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -65916,7 +66447,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 130,
+      "misses": 131,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -65999,7 +66530,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 14,
+      "misses": 15,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -66082,7 +66613,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 154,
+      "misses": 155,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -66165,7 +66696,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 113,
+      "misses": 114,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -66248,7 +66779,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 60,
+      "misses": 61,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -66331,7 +66862,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 113,
+      "misses": 114,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -66414,7 +66945,7 @@
         "vin": null,
         "year": 2007
       },
-      "misses": 5,
+      "misses": 6,
       "missing": [
         "model_match",
         "year",
@@ -66491,7 +67022,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 139,
+      "misses": 140,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -66574,7 +67105,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 146,
+      "misses": 147,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -66657,7 +67188,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 47,
+      "misses": 48,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -66740,7 +67271,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 103,
+      "misses": 104,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -66823,7 +67354,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 123,
+      "misses": 124,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -66906,7 +67437,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 135,
+      "misses": 136,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -66989,7 +67520,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 119,
+      "misses": 120,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -67072,7 +67603,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 104,
+      "misses": 105,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -67155,7 +67686,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 50,
+      "misses": 51,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -67238,7 +67769,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 13,
+      "misses": 14,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -67321,7 +67852,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 118,
+      "misses": 119,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -67404,7 +67935,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 92,
+      "misses": 93,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -67487,7 +68018,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 108,
+      "misses": 109,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -67570,7 +68101,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 18,
+      "misses": 19,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -67653,7 +68184,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 111,
+      "misses": 112,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -67736,7 +68267,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 60,
+      "misses": 61,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -67819,7 +68350,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 107,
+      "misses": 108,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -67902,7 +68433,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 80,
+      "misses": 81,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -67985,7 +68516,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 66,
+      "misses": 67,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -68068,7 +68599,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 81,
+      "misses": 82,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -68151,7 +68682,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 34,
+      "misses": 35,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -68234,7 +68765,7 @@
         "vin": null,
         "year": 2019
       },
-      "misses": 6,
+      "misses": 7,
       "missing": [
         "year",
         "interior_black",
@@ -68310,7 +68841,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 37,
+      "misses": 38,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -68393,7 +68924,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 63,
+      "misses": 64,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -68476,7 +69007,7 @@
         "vin": null,
         "year": 2024
       },
-      "misses": 4,
+      "misses": 5,
       "missing": [
         "year",
         "interior_black",
@@ -68552,7 +69083,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 36,
+      "misses": 37,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -68635,7 +69166,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 62,
+      "misses": 63,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -68718,7 +69249,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 68,
+      "misses": 69,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -68801,7 +69332,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 43,
+      "misses": 44,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -68884,7 +69415,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 37,
+      "misses": 38,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -68967,7 +69498,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 23,
+      "misses": 24,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -69050,7 +69581,7 @@
         "vin": null,
         "year": 2021
       },
-      "misses": 7,
+      "misses": 8,
       "missing": [
         "model_match",
         "year",
@@ -69127,7 +69658,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 12,
+      "misses": 13,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -69210,7 +69741,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 40,
+      "misses": 41,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -69293,7 +69824,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 60,
+      "misses": 61,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -69376,7 +69907,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 48,
+      "misses": 49,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -69459,7 +69990,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 38,
+      "misses": 39,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -69542,7 +70073,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 46,
+      "misses": 47,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -69625,7 +70156,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 54,
+      "misses": 55,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -69708,7 +70239,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 48,
+      "misses": 49,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -69791,7 +70322,7 @@
         "vin": null,
         "year": 2015
       },
-      "misses": 2,
+      "misses": 3,
       "missing": [
         "model_match",
         "year",
@@ -69868,7 +70399,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 17,
+      "misses": 18,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -69951,7 +70482,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 20,
+      "misses": 21,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -70034,7 +70565,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 28,
+      "misses": 29,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -70117,7 +70648,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 46,
+      "misses": 47,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -70200,7 +70731,7 @@
         "vin": null,
         "year": 2023
       },
-      "misses": 10,
+      "misses": 11,
       "missing": [
         "model_match",
         "year",
@@ -70277,7 +70808,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 32,
+      "misses": 33,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -70360,7 +70891,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 26,
+      "misses": 27,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -70443,7 +70974,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 31,
+      "misses": 32,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -70526,7 +71057,7 @@
         "vin": null,
         "year": 2022
       },
-      "misses": 9,
+      "misses": 10,
       "missing": [
         "model_match",
         "year",
@@ -70604,7 +71135,7 @@
         "vin": null,
         "year": 2020
       },
-      "misses": 7,
+      "misses": 8,
       "missing": [
         "model_match",
         "year",
@@ -70681,7 +71212,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 24,
+      "misses": 25,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -70764,7 +71295,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 15,
+      "misses": 16,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -70847,7 +71378,7 @@
         "vin": null,
         "year": null
       },
-      "misses": 15,
+      "misses": 16,
       "missing": [
         "model_match",
         "powertrain_match",
@@ -70930,7 +71461,7 @@
         "vin": null,
         "year": 2019
       },
-      "misses": 8,
+      "misses": 9,
       "missing": [
         "model_match",
         "year",
@@ -71007,7 +71538,7 @@
         "vin": null,
         "year": 2012
       },
-      "misses": 3,
+      "misses": 4,
       "missing": [
         "model_match",
         "year",
@@ -71084,7 +71615,7 @@
         "vin": null,
         "year": 2022
       },
-      "misses": 4,
+      "misses": 5,
       "missing": [
         "model_match",
         "year",
@@ -71161,7 +71692,7 @@
         "vin": null,
         "year": 2015
       },
-      "misses": 4,
+      "misses": 5,
       "missing": [
         "model_match",
         "year",
@@ -71238,7 +71769,7 @@
         "vin": null,
         "year": 2018
       },
-      "misses": 1,
+      "misses": 2,
       "missing": [
         "model_match",
         "year",
@@ -71315,7 +71846,7 @@
         "vin": null,
         "year": 2016
       },
-      "misses": 0,
+      "misses": 1,
       "missing": [
         "model_match",
         "year",
