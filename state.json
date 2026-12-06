@@ -38860,7 +38860,7 @@
       "status": "irrelevant"
     },
     "drom:167009169": {
-      "last_seen_at": "2026-11-06T20:54:04Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 6250000,
         "cash_price": null,
@@ -38917,12 +38917,86 @@
         },
         "target_id": "teramont-pro-2026",
         "target_name": "Volkswagen Teramont Pro 2026",
-        "title": "Продажа Volkswagen Teramont 2026, 6 250 000 руб",
+        "title": "Продажа Фольксваген Терамонт 2026, 6 250 000 руб",
         "top_trim": {
           "source_text": null,
           "value": null
         },
         "url": "https://auto.drom.ru/ufa/volkswagen/teramont/167009169.html",
+        "vin": null,
+        "year": 2026
+      },
+      "misses": 0,
+      "missing": [
+        "model_match"
+      ],
+      "removed": false,
+      "status": "irrelevant"
+    },
+    "drom:167211177": {
+      "last_seen_at": "2026-12-06T00:03:13Z",
+      "listing": {
+        "advertised_price": 7550000,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://s.auto.drom.ru/photo/v2/EH1ljPbIQvPqRCzjZ2PsihEoUQd66q4zLus-8WrHVLb6EOQNEEz-t9O_oS0559RKTk7Zl_JWuF3ibnY9/ttn.jpg",
+        "in_stock": {
+          "source_text": null,
+          "value": null
+        },
+        "interior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "is_new": {
+          "source_text": "с пробегом",
+          "value": false
+        },
+        "listing_id": "167211177",
+        "location": "Москва",
+        "mileage_km": null,
+        "model_match": {
+          "source_text": "Volkswagen Teramont 2026 в Москве, Новая поставка Volkswagen в РОЛЬФ на специальных условиях, АКПП, бензин, 4wd, новый а",
+          "value": false
+        },
+        "powertrain_match": {
+          "source_text": null,
+          "value": null
+        },
+        "price_currency": "RUB",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "russia",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "drom",
+        "source_market": "unknown",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "teramont-pro-2026",
+        "target_name": "Volkswagen Teramont Pro 2026",
+        "title": "Продажа Volkswagen Teramont 2026, 7 550 000 руб",
+        "top_trim": {
+          "source_text": null,
+          "value": null
+        },
+        "url": "https://auto.drom.ru/moscow/volkswagen/teramont/167211177.html",
         "vin": null,
         "year": 2026
       },
@@ -40639,6 +40713,80 @@
       "removed": false,
       "status": "irrelevant"
     },
+    "drom:228737748": {
+      "last_seen_at": "2026-12-06T00:03:13Z",
+      "listing": {
+        "advertised_price": 7550000,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://s.auto.drom.ru/photo/v2/ac5fS7jkiZ94YWMJ9j7j0iVmiFajDX9sDs4XSUAVJuztuYyY-w7zvrn3qqGSjJSvawFgPdiVFJAhc_1L/ttn.jpg",
+        "in_stock": {
+          "source_text": null,
+          "value": null
+        },
+        "interior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "is_new": {
+          "source_text": "с пробегом",
+          "value": false
+        },
+        "listing_id": "228737748",
+        "location": "Москва",
+        "mileage_km": null,
+        "model_match": {
+          "source_text": "Фольксваген Терамонт 2026 года в Москве, новый авто, 4WD, автоматическая коробка, Новая поставка Volkswagen в РОЛЬФ на с",
+          "value": false
+        },
+        "powertrain_match": {
+          "source_text": null,
+          "value": null
+        },
+        "price_currency": "RUB",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "russia",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "drom",
+        "source_market": "unknown",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "teramont-pro-2026",
+        "target_name": "Volkswagen Teramont Pro 2026",
+        "title": "Продажа Фольксваген Терамонт 2026, 7 550 000 руб",
+        "top_trim": {
+          "source_text": null,
+          "value": null
+        },
+        "url": "https://auto.drom.ru/moscow/volkswagen/teramont/228737748.html",
+        "vin": null,
+        "year": 2026
+      },
+      "misses": 0,
+      "missing": [
+        "model_match"
+      ],
+      "removed": false,
+      "status": "irrelevant"
+    },
     "drom:228990438": {
       "last_seen_at": "2026-09-25T18:36:20Z",
       "listing": {
@@ -41459,6 +41607,80 @@
       "removed": false,
       "status": "irrelevant"
     },
+    "drom:266449834": {
+      "last_seen_at": "2026-12-06T00:03:13Z",
+      "listing": {
+        "advertised_price": 7550000,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://s.auto.drom.ru/photo/v2/aMTh6idPX1v7BOd1_stwGTjW4f9S2wBvmX60MiFwFANLEOqU7Xxx_y8z0GkizZlcC2xOi0wincC_xcj1/ttn.jpg",
+        "in_stock": {
+          "source_text": null,
+          "value": null
+        },
+        "interior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "is_new": {
+          "source_text": "с пробегом",
+          "value": false
+        },
+        "listing_id": "266449834",
+        "location": "Москва",
+        "mileage_km": null,
+        "model_match": {
+          "source_text": "Фольксваген Терамонт 2026 в Москве, новый авто, Новая поставка Volkswagen в РОЛЬФ на специальных условиях, 2 литра, бенз",
+          "value": false
+        },
+        "powertrain_match": {
+          "source_text": null,
+          "value": null
+        },
+        "price_currency": "RUB",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "russia",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "drom",
+        "source_market": "unknown",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "teramont-pro-2026",
+        "target_name": "Volkswagen Teramont Pro 2026",
+        "title": "Продажа Volkswagen Teramont 2026, 7 550 000 руб",
+        "top_trim": {
+          "source_text": null,
+          "value": null
+        },
+        "url": "https://auto.drom.ru/moscow/volkswagen/teramont/266449834.html",
+        "vin": null,
+        "year": 2026
+      },
+      "misses": 0,
+      "missing": [
+        "model_match"
+      ],
+      "removed": false,
+      "status": "irrelevant"
+    },
     "drom:269015675": {
       "last_seen_at": "2026-09-04T09:39:21Z",
       "listing": {
@@ -42046,6 +42268,80 @@
           "value": null
         },
         "url": "https://auto.drom.ru/spb/volkswagen/teramont/288302678.html",
+        "vin": null,
+        "year": 2026
+      },
+      "misses": 0,
+      "missing": [
+        "model_match"
+      ],
+      "removed": false,
+      "status": "irrelevant"
+    },
+    "drom:288700925": {
+      "last_seen_at": "2026-12-06T00:03:13Z",
+      "listing": {
+        "advertised_price": 7550000,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://s.auto.drom.ru/photo/v2/UYnfc4RVkH8lSRA2v7pnc2KV0OxqZg60AEaznAJZ4B68FD87eT-_qiPPbTbXEyfTDna_gztrlxz9Hl5o/ttn.jpg",
+        "in_stock": {
+          "source_text": null,
+          "value": null
+        },
+        "interior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "is_new": {
+          "source_text": "с пробегом",
+          "value": false
+        },
+        "listing_id": "288700925",
+        "location": "Москва",
+        "mileage_km": null,
+        "model_match": {
+          "source_text": "Фольксваген Терамонт 2026 в Москве, 4wd, Новая поставка Volkswagen в РОЛЬФ на специальных условиях, с документами, акпп,",
+          "value": false
+        },
+        "powertrain_match": {
+          "source_text": null,
+          "value": null
+        },
+        "price_currency": "RUB",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "russia",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "drom",
+        "source_market": "unknown",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "teramont-pro-2026",
+        "target_name": "Volkswagen Teramont Pro 2026",
+        "title": "Продажа Volkswagen Teramont 2026, 7 550 000 руб",
+        "top_trim": {
+          "source_text": null,
+          "value": null
+        },
+        "url": "https://auto.drom.ru/moscow/volkswagen/teramont/288700925.html",
         "vin": null,
         "year": 2026
       },
@@ -42644,6 +42940,80 @@
           "value": null
         },
         "url": "https://auto.drom.ru/moscow/volkswagen/teramont/321887839.html",
+        "vin": null,
+        "year": 2026
+      },
+      "misses": 0,
+      "missing": [
+        "model_match"
+      ],
+      "removed": false,
+      "status": "irrelevant"
+    },
+    "drom:326161335": {
+      "last_seen_at": "2026-12-06T00:03:13Z",
+      "listing": {
+        "advertised_price": 7550000,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://s.auto.drom.ru/photo/v2/irU50WHL6HXwxTqI_9V9ZonumurYNJ6k-iwGr0qnN1rLoDjUUNBHbEWbCpnedNzAxshFYjqnAsjfZ1DH/ttn.jpg",
+        "in_stock": {
+          "source_text": null,
+          "value": null
+        },
+        "interior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "is_new": {
+          "source_text": "с пробегом",
+          "value": false
+        },
+        "listing_id": "326161335",
+        "location": "Москва",
+        "mileage_km": null,
+        "model_match": {
+          "source_text": "Продажа Фольксваген Терамонт 2026 года в Москве, акпп, 2л., бензин, Новая поставка Volkswagen в РОЛЬФ на специальных усл",
+          "value": false
+        },
+        "powertrain_match": {
+          "source_text": null,
+          "value": null
+        },
+        "price_currency": "RUB",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "russia",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "drom",
+        "source_market": "unknown",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "teramont-pro-2026",
+        "target_name": "Volkswagen Teramont Pro 2026",
+        "title": "Продажа Фольксваген Терамонт 2026, 7 550 000 руб",
+        "top_trim": {
+          "source_text": null,
+          "value": null
+        },
+        "url": "https://auto.drom.ru/moscow/volkswagen/teramont/326161335.html",
         "vin": null,
         "year": 2026
       },
@@ -45177,6 +45547,80 @@
       "removed": false,
       "status": "irrelevant"
     },
+    "drom:413734526": {
+      "last_seen_at": "2026-12-06T00:03:13Z",
+      "listing": {
+        "advertised_price": 7550000,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://s.auto.drom.ru/photo/v2/w415JoSaLTtdbNA1WUO9xnG2PGIGSOccgAk0ei3QonTsH9ByQk2wQscHCbXTUyB_1S9VdhBIATKXfQaB/ttn.jpg",
+        "in_stock": {
+          "source_text": null,
+          "value": null
+        },
+        "interior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "is_new": {
+          "source_text": "с пробегом",
+          "value": false
+        },
+        "listing_id": "413734526",
+        "location": "Москва",
+        "mileage_km": null,
+        "model_match": {
+          "source_text": "Volkswagen Teramont 2026 в Москве, Новая поставка Volkswagen в РОЛЬФ на специальных условиях, автомат, 2 литра, черный, ",
+          "value": false
+        },
+        "powertrain_match": {
+          "source_text": null,
+          "value": null
+        },
+        "price_currency": "RUB",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "russia",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "drom",
+        "source_market": "unknown",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "teramont-pro-2026",
+        "target_name": "Volkswagen Teramont Pro 2026",
+        "title": "Продажа Volkswagen Teramont 2026, 7 550 000 руб",
+        "top_trim": {
+          "source_text": null,
+          "value": null
+        },
+        "url": "https://auto.drom.ru/moscow/volkswagen/teramont/413734526.html",
+        "vin": null,
+        "year": 2026
+      },
+      "misses": 0,
+      "missing": [
+        "model_match"
+      ],
+      "removed": false,
+      "status": "irrelevant"
+    },
     "drom:415321614": {
       "last_seen_at": "2026-11-06T20:54:04Z",
       "listing": {
@@ -45241,6 +45685,80 @@
           "value": null
         },
         "url": "https://auto.drom.ru/himki/volkswagen/teramont/415321614.html",
+        "vin": null,
+        "year": 2026
+      },
+      "misses": 0,
+      "missing": [
+        "model_match"
+      ],
+      "removed": false,
+      "status": "irrelevant"
+    },
+    "drom:417000265": {
+      "last_seen_at": "2026-12-06T00:03:13Z",
+      "listing": {
+        "advertised_price": 7550000,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://s.auto.drom.ru/photo/v2/-lTj9wC1Qpo_mKTv85ssvWmXf9YR0ycEjZ4l4njbkguQhYT9ciI789Cwu2Cea0F4zTf-rfcMguD23CML/ttn.jpg",
+        "in_stock": {
+          "source_text": null,
+          "value": null
+        },
+        "interior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "is_new": {
+          "source_text": "с пробегом",
+          "value": false
+        },
+        "listing_id": "417000265",
+        "location": "Москва",
+        "mileage_km": null,
+        "model_match": {
+          "source_text": "Купить Фольксваген Терамонт в Москве, 4вд, бензин, Новая поставка Volkswagen в РОЛЬФ на специальных условиях, цена 7.6 м",
+          "value": false
+        },
+        "powertrain_match": {
+          "source_text": null,
+          "value": null
+        },
+        "price_currency": "RUB",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "russia",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "drom",
+        "source_market": "unknown",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "teramont-pro-2026",
+        "target_name": "Volkswagen Teramont Pro 2026",
+        "title": "Продажа Фольксваген Терамонт 2026, 7 550 000 руб",
+        "top_trim": {
+          "source_text": null,
+          "value": null
+        },
+        "url": "https://auto.drom.ru/moscow/volkswagen/teramont/417000265.html",
         "vin": null,
         "year": 2026
       },
@@ -45759,6 +46277,80 @@
           "value": null
         },
         "url": "https://auto.drom.ru/moscow/volkswagen/teramont/429118108.html",
+        "vin": null,
+        "year": 2026
+      },
+      "misses": 0,
+      "missing": [
+        "model_match"
+      ],
+      "removed": false,
+      "status": "irrelevant"
+    },
+    "drom:433767442": {
+      "last_seen_at": "2026-12-06T00:03:13Z",
+      "listing": {
+        "advertised_price": 7550000,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://s.auto.drom.ru/photo/v2/lnrTEGpmMrROlnYdtVlulCazD2e0mnU88dpaKphHH_9rgZ3HeLe5PjyfcFh5B3g_hLrESbXbp2CZTHx8/ttn.jpg",
+        "in_stock": {
+          "source_text": null,
+          "value": null
+        },
+        "interior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "is_new": {
+          "source_text": "с пробегом",
+          "value": false
+        },
+        "listing_id": "433767442",
+        "location": "Москва",
+        "mileage_km": null,
+        "model_match": {
+          "source_text": "Купить Фольксваген Терамонт 2026 в Москве, 2 литра, бензин, новый авто, Новая поставка Volkswagen в РОЛЬФ на специальных",
+          "value": false
+        },
+        "powertrain_match": {
+          "source_text": null,
+          "value": null
+        },
+        "price_currency": "RUB",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "russia",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "drom",
+        "source_market": "unknown",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "teramont-pro-2026",
+        "target_name": "Volkswagen Teramont Pro 2026",
+        "title": "Продажа Volkswagen Teramont 2026, 7 550 000 руб",
+        "top_trim": {
+          "source_text": null,
+          "value": null
+        },
+        "url": "https://auto.drom.ru/moscow/volkswagen/teramont/433767442.html",
         "vin": null,
         "year": 2026
       },
@@ -46500,6 +47092,80 @@
           "value": null
         },
         "url": "https://auto.drom.ru/moscow/volkswagen/teramont/463418716.html",
+        "vin": null,
+        "year": 2026
+      },
+      "misses": 0,
+      "missing": [
+        "model_match"
+      ],
+      "removed": false,
+      "status": "irrelevant"
+    },
+    "drom:466086560": {
+      "last_seen_at": "2026-12-06T00:03:13Z",
+      "listing": {
+        "advertised_price": 7550000,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://s.auto.drom.ru/photo/v2/MpLFTwhmdvm6JTaQlk50r6dSy1w6a9VooJqwJczEEFNUi9nik6_ioLF2gwDNTcS_wKZWHcxxxbjTKeMB/ttn.jpg",
+        "in_stock": {
+          "source_text": null,
+          "value": null
+        },
+        "interior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "is_new": {
+          "source_text": "с пробегом",
+          "value": false
+        },
+        "listing_id": "466086560",
+        "location": "Москва",
+        "mileage_km": null,
+        "model_match": {
+          "source_text": "Купить Фольксваген Терамонт 2026 в Москве, бензин, автомат, цена 7550000 р., 4вд, Новая поставка Volkswagen в РОЛЬФ на с",
+          "value": false
+        },
+        "powertrain_match": {
+          "source_text": null,
+          "value": null
+        },
+        "price_currency": "RUB",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "russia",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "drom",
+        "source_market": "unknown",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "teramont-pro-2026",
+        "target_name": "Volkswagen Teramont Pro 2026",
+        "title": "Продажа Фольксваген Терамонт 2026, 7 550 000 руб",
+        "top_trim": {
+          "source_text": null,
+          "value": null
+        },
+        "url": "https://auto.drom.ru/moscow/volkswagen/teramont/466086560.html",
         "vin": null,
         "year": 2026
       },
@@ -48600,6 +49266,80 @@
           "value": null
         },
         "url": "https://auto.drom.ru/himki/volkswagen/teramont/546715495.html",
+        "vin": null,
+        "year": 2026
+      },
+      "misses": 0,
+      "missing": [
+        "model_match"
+      ],
+      "removed": false,
+      "status": "irrelevant"
+    },
+    "drom:548622340": {
+      "last_seen_at": "2026-12-06T00:03:13Z",
+      "listing": {
+        "advertised_price": 7550000,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://s.auto.drom.ru/photo/v2/3fJMc6vMuHkHZOGOt5FJOcI8qCs0y2CCkqPwY6K5CRdzmBFLo2meoIcA5SdmA8_qrTjsKNIT52oy_qUM/ttn.jpg",
+        "in_stock": {
+          "source_text": null,
+          "value": null
+        },
+        "interior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "is_new": {
+          "source_text": "с пробегом",
+          "value": false
+        },
+        "listing_id": "548622340",
+        "location": "Москва",
+        "mileage_km": null,
+        "model_match": {
+          "source_text": "Volkswagen Teramont 2026 года в Москве, 4 вд, цена 7.6 млн.р., 2 литра | Объявление о продаже Volkswagen Teramont 2026, ",
+          "value": false
+        },
+        "powertrain_match": {
+          "source_text": null,
+          "value": null
+        },
+        "price_currency": "RUB",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "russia",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "drom",
+        "source_market": "unknown",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "teramont-pro-2026",
+        "target_name": "Volkswagen Teramont Pro 2026",
+        "title": "Продажа Volkswagen Teramont 2026, 7 550 000 руб",
+        "top_trim": {
+          "source_text": null,
+          "value": null
+        },
+        "url": "https://auto.drom.ru/moscow/volkswagen/teramont/548622340.html",
         "vin": null,
         "year": 2026
       },
@@ -51884,6 +52624,80 @@
       "removed": false,
       "status": "irrelevant"
     },
+    "drom:694952593": {
+      "last_seen_at": "2026-12-06T00:03:13Z",
+      "listing": {
+        "advertised_price": 7550000,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://s.auto.drom.ru/photo/v2/Px2ZmTxdMPCtksQajSr0LpK2rUTeNb2yA-TfcTmbOVImp8tkPg33B8RtHPoUnv5chIMCwZoxIb7htdOs/ttn.jpg",
+        "in_stock": {
+          "source_text": null,
+          "value": null
+        },
+        "interior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "is_new": {
+          "source_text": "с пробегом",
+          "value": false
+        },
+        "listing_id": "694952593",
+        "location": "Москва",
+        "mileage_km": null,
+        "model_match": {
+          "source_text": "Продам Volkswagen Teramont 26 год в Москве, 4вд, бензин, Новая поставка Volkswagen в РОЛЬФ на специальных условиях, авто",
+          "value": false
+        },
+        "powertrain_match": {
+          "source_text": null,
+          "value": null
+        },
+        "price_currency": "RUB",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "russia",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "drom",
+        "source_market": "unknown",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "teramont-pro-2026",
+        "target_name": "Volkswagen Teramont Pro 2026",
+        "title": "Продажа Volkswagen Teramont 2026, 7 550 000 руб",
+        "top_trim": {
+          "source_text": null,
+          "value": null
+        },
+        "url": "https://auto.drom.ru/moscow/volkswagen/teramont/694952593.html",
+        "vin": null,
+        "year": 2026
+      },
+      "misses": 0,
+      "missing": [
+        "model_match"
+      ],
+      "removed": false,
+      "status": "irrelevant"
+    },
     "drom:696821658": {
       "last_seen_at": "2026-09-04T14:21:38Z",
       "listing": {
@@ -52022,6 +52836,80 @@
           "value": null
         },
         "url": "https://auto.drom.ru/moscow/volkswagen/teramont/697051075.html",
+        "vin": null,
+        "year": 2026
+      },
+      "misses": 0,
+      "missing": [
+        "model_match"
+      ],
+      "removed": false,
+      "status": "irrelevant"
+    },
+    "drom:697558477": {
+      "last_seen_at": "2026-12-06T00:03:13Z",
+      "listing": {
+        "advertised_price": 7550000,
+        "cash_price": null,
+        "commercial_recycling_fee_status": null,
+        "dcc": {
+          "source_text": null,
+          "value": null
+        },
+        "epts_status": null,
+        "exterior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "image_url": "https://s.auto.drom.ru/photo/v2/5whJ868QoNh226TcxV9Brx7xkBifKN4-lgERdejGxtce-RFz8Bjz30WbVi6Jn7sXSxJw8o7PGMBX47tZ/ttn.jpg",
+        "in_stock": {
+          "source_text": null,
+          "value": null
+        },
+        "interior_black": {
+          "source_text": null,
+          "value": null
+        },
+        "is_new": {
+          "source_text": "с пробегом",
+          "value": false
+        },
+        "listing_id": "697558477",
+        "location": "Москва",
+        "mileage_km": null,
+        "model_match": {
+          "source_text": "Фольксваген Терамонт 2026 в Москве, 4WD, стоимость 7.6 млн.р., 2000 куб.см, автомат at, новый авто, Новая поставка Volks",
+          "value": false
+        },
+        "powertrain_match": {
+          "source_text": null,
+          "value": null
+        },
+        "price_currency": "RUB",
+        "price_qualifier": "unqualified",
+        "rear_seat_entertainment": {
+          "source_text": null,
+          "value": null
+        },
+        "region": "russia",
+        "sold": {
+          "source_text": null,
+          "value": null
+        },
+        "source": "drom",
+        "source_market": "unknown",
+        "steering_left": {
+          "source_text": null,
+          "value": null
+        },
+        "target_id": "teramont-pro-2026",
+        "target_name": "Volkswagen Teramont Pro 2026",
+        "title": "Продажа Volkswagen Teramont 2026, 7 550 000 руб",
+        "top_trim": {
+          "source_text": null,
+          "value": null
+        },
+        "url": "https://auto.drom.ru/moscow/volkswagen/teramont/697558477.html",
         "vin": null,
         "year": 2026
       },
@@ -52408,9 +53296,9 @@
       "status": "irrelevant"
     },
     "drom:726992010": {
-      "last_seen_at": "2026-11-05T02:27:31Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
-        "advertised_price": 7100000,
+        "advertised_price": 7550000,
         "cash_price": null,
         "commercial_recycling_fee_status": null,
         "dcc": {
@@ -52465,7 +53353,7 @@
         },
         "target_id": "teramont-pro-2026",
         "target_name": "Volkswagen Teramont Pro 2026",
-        "title": "Продажа Фольксваген Терамонт 2026, 7 100 000 руб",
+        "title": "Продажа Фольксваген Терамонт 2026, 7 550 000 руб",
         "top_trim": {
           "source_text": null,
           "value": null
@@ -53889,9 +54777,9 @@
       "status": "irrelevant"
     },
     "drom:790502930": {
-      "last_seen_at": "2026-11-05T10:55:17Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
-        "advertised_price": 7100000,
+        "advertised_price": 7550000,
         "cash_price": null,
         "commercial_recycling_fee_status": null,
         "dcc": {
@@ -53946,7 +54834,7 @@
         },
         "target_id": "teramont-pro-2026",
         "target_name": "Volkswagen Teramont Pro 2026",
-        "title": "Продажа Volkswagen Teramont 2026, 7 100 000 руб",
+        "title": "Продажа Volkswagen Teramont 2026, 7 550 000 руб",
         "top_trim": {
           "source_text": null,
           "value": null
@@ -54630,9 +55518,9 @@
       "status": "irrelevant"
     },
     "drom:816316543": {
-      "last_seen_at": "2026-11-05T10:55:17Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
-        "advertised_price": 7100000,
+        "advertised_price": 7550000,
         "cash_price": null,
         "commercial_recycling_fee_status": null,
         "dcc": {
@@ -54687,7 +55575,7 @@
         },
         "target_id": "teramont-pro-2026",
         "target_name": "Volkswagen Teramont Pro 2026",
-        "title": "Продажа Фольксваген Терамонт 2026, 7 100 000 руб",
+        "title": "Продажа Volkswagen Teramont 2026, 7 550 000 руб",
         "top_trim": {
           "source_text": null,
           "value": null
@@ -54853,9 +55741,9 @@
       "status": "irrelevant"
     },
     "drom:818310176": {
-      "last_seen_at": "2026-11-05T10:55:17Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
-        "advertised_price": 7100000,
+        "advertised_price": 7350000,
         "cash_price": null,
         "commercial_recycling_fee_status": null,
         "dcc": {
@@ -54910,7 +55798,7 @@
         },
         "target_id": "teramont-pro-2026",
         "target_name": "Volkswagen Teramont Pro 2026",
-        "title": "Продажа Фольксваген Терамонт 2026, 7 100 000 руб",
+        "title": "Продажа Фольксваген Терамонт 2026, 7 350 000 руб",
         "top_trim": {
           "source_text": null,
           "value": null
@@ -57017,9 +57905,9 @@
       "status": "irrelevant"
     },
     "drom:878043182": {
-      "last_seen_at": "2026-11-05T18:45:23Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
-        "advertised_price": 7100000,
+        "advertised_price": 7550000,
         "cash_price": null,
         "commercial_recycling_fee_status": null,
         "dcc": {
@@ -57074,7 +57962,7 @@
         },
         "target_id": "teramont-pro-2026",
         "target_name": "Volkswagen Teramont Pro 2026",
-        "title": "Продажа Volkswagen Teramont 2026, 7 100 000 руб",
+        "title": "Продажа Volkswagen Teramont 2026, 7 550 000 руб",
         "top_trim": {
           "source_text": null,
           "value": null
@@ -57461,9 +58349,9 @@
       "status": "irrelevant"
     },
     "drom:889772619": {
-      "last_seen_at": "2026-11-05T18:45:23Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
-        "advertised_price": 7100000,
+        "advertised_price": 7550000,
         "cash_price": null,
         "commercial_recycling_fee_status": null,
         "dcc": {
@@ -57518,7 +58406,7 @@
         },
         "target_id": "teramont-pro-2026",
         "target_name": "Volkswagen Teramont Pro 2026",
-        "title": "Продажа Фольксваген Терамонт 2026, 7 100 000 руб",
+        "title": "Продажа Фольксваген Терамонт 2026, 7 550 000 руб",
         "top_trim": {
           "source_text": null,
           "value": null
@@ -58581,9 +59469,9 @@
       "status": "irrelevant"
     },
     "drom:910072820": {
-      "last_seen_at": "2026-11-05T18:45:23Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
-        "advertised_price": 7100000,
+        "advertised_price": 7550000,
         "cash_price": null,
         "commercial_recycling_fee_status": null,
         "dcc": {
@@ -58638,7 +59526,7 @@
         },
         "target_id": "teramont-pro-2026",
         "target_name": "Volkswagen Teramont Pro 2026",
-        "title": "Продажа Volkswagen Teramont 2026, 7 100 000 руб",
+        "title": "Продажа Volkswagen Teramont 2026, 7 550 000 руб",
         "top_trim": {
           "source_text": null,
           "value": null
@@ -59622,7 +60510,7 @@
       "status": "irrelevant"
     },
     "kolesa:172799682": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 25000000,
         "cash_price": null,
@@ -59697,7 +60585,7 @@
       "status": "irrelevant"
     },
     "kolesa:176019067": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 20500000,
         "cash_price": null,
@@ -59923,7 +60811,7 @@
       "status": "irrelevant"
     },
     "kolesa:193937485": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 23000000,
         "cash_price": null,
@@ -60301,7 +61189,7 @@
       "status": "irrelevant"
     },
     "kolesa:200176267": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 18000000,
         "cash_price": null,
@@ -60680,7 +61568,7 @@
       "status": "irrelevant"
     },
     "kolesa:205863102": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 27500000,
         "cash_price": null,
@@ -61363,7 +62251,7 @@
       "status": "irrelevant"
     },
     "kolesa:221640722": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 27500000,
         "cash_price": null,
@@ -62045,7 +62933,7 @@
       "status": "irrelevant"
     },
     "kolesa:226185750": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 23200000,
         "cash_price": null,
@@ -62726,7 +63614,7 @@
       "status": "irrelevant"
     },
     "kolesa:227413712": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 20700000,
         "cash_price": null,
@@ -62953,7 +63841,7 @@
       "status": "irrelevant"
     },
     "kolesa:228269496": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 20000000,
         "cash_price": null,
@@ -64770,7 +65658,7 @@
       "status": "irrelevant"
     },
     "kolesa:230989059": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 18890000,
         "cash_price": null,
@@ -65074,7 +65962,7 @@
       "status": "irrelevant"
     },
     "kolesa:231118260": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 20500000,
         "cash_price": null,
@@ -68845,7 +69733,7 @@
       "status": "irrelevant"
     },
     "kolesa:232680445": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 17500000,
         "cash_price": null,
@@ -70288,7 +71176,7 @@
       "status": "irrelevant"
     },
     "kolesa:233907503": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 17000000,
         "cash_price": null,
@@ -70365,7 +71253,7 @@
       "status": "irrelevant"
     },
     "kolesa:234005887": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 15590000,
         "cash_price": null,
@@ -70517,7 +71405,7 @@
       "status": "irrelevant"
     },
     "kolesa:234058951": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 18200000,
         "cash_price": null,
@@ -70669,7 +71557,7 @@
       "status": "irrelevant"
     },
     "kolesa:234105093": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 15590000,
         "cash_price": null,
@@ -70745,7 +71633,7 @@
       "status": "irrelevant"
     },
     "kolesa:234105214": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 15590000,
         "cash_price": null,
@@ -70821,7 +71709,7 @@
       "status": "irrelevant"
     },
     "kolesa:234105296": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 15790000,
         "cash_price": null,
@@ -71051,7 +71939,7 @@
       "status": "irrelevant"
     },
     "kolesa:234264530": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 25400000,
         "cash_price": null,
@@ -71127,7 +72015,7 @@
       "status": "irrelevant"
     },
     "kolesa:234456485": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 29500000,
         "cash_price": null,
@@ -71202,7 +72090,7 @@
       "status": "irrelevant"
     },
     "mashina:6a0377efbd89557b15896cbc": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 4573635,
         "cash_price": null,
@@ -71952,9 +72840,9 @@
       "status": "irrelevant"
     },
     "mashina:6a5fb33737fb802afaf976a8": {
-      "last_seen_at": "2026-12-04T08:36:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
-        "advertised_price": 4416205,
+        "advertised_price": 4416225,
         "cash_price": null,
         "commercial_recycling_fee_status": null,
         "dcc": {
@@ -72009,7 +72897,7 @@
         },
         "target_id": "teramont-pro-2026",
         "target_name": "Volkswagen Teramont Pro 2026",
-        "title": "Volkswagen Teramont I Рестайлинг 2.0 AT 4WD — купить внедорожник 5 дв. от 4 416 205 сом в Кыргызстане: цвет черный, 2026 | Mashina.kg",
+        "title": "Volkswagen Teramont I Рестайлинг 2.0 AT 4WD — купить внедорожник 5 дв. от 4 416 225 сом в Кыргызстане: цвет черный, 2026 | Mashina.kg",
         "top_trim": {
           "source_text": null,
           "value": null
@@ -72018,7 +72906,7 @@
         "vin": null,
         "year": 2026
       },
-      "misses": 2,
+      "misses": 0,
       "missing": [
         "top_trim"
       ],
@@ -72330,7 +73218,7 @@
       "status": "irrelevant"
     },
     "mashina:6a74d937c22b3c6c868ffb89": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 4634850,
         "cash_price": null,
@@ -72479,7 +73367,7 @@
       "status": "irrelevant"
     },
     "mashina:6a7836dc5d9a3aa8a06f8630": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 4809750,
         "cash_price": null,
@@ -72628,7 +73516,7 @@
       "status": "irrelevant"
     },
     "mashina:6a8f13015a54fa69289bbc34": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 4591125,
         "cash_price": null,
@@ -72777,7 +73665,7 @@
       "status": "irrelevant"
     },
     "mashina:6aab02b0d26c1cb6a2050297": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 4503675,
         "cash_price": null,
@@ -72851,7 +73739,7 @@
       "status": "irrelevant"
     },
     "mashina:6aad1cc8ab0dc1d9b57f94b2": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 4591125,
         "cash_price": null,
@@ -72925,7 +73813,7 @@
       "status": "irrelevant"
     },
     "mashina:6aae6d2e2aeee1dff55fa6c4": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 4547400,
         "cash_price": null,
@@ -73147,7 +74035,7 @@
       "status": "irrelevant"
     },
     "mashina:6ad3498b2e0f6f03814e5ee5": {
-      "last_seen_at": "2026-12-05T17:58:15Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
         "advertised_price": 4678575,
         "cash_price": null,
@@ -73295,39 +74183,39 @@
       "status": "candidate"
     },
     "mashina:6ae55d85a3416b710adb13a5": {
-      "last_seen_at": "2026-12-05T00:57:14Z",
+      "last_seen_at": "2026-12-06T00:03:13Z",
       "listing": {
-        "advertised_price": 3541709,
+        "advertised_price": 3541725,
         "cash_price": null,
         "commercial_recycling_fee_status": null,
         "dcc": {
-          "source_text": null,
-          "value": null
+          "source_text": "Адаптивная подвеска",
+          "value": true
         },
         "epts_status": null,
         "exterior_black": {
-          "source_text": null,
-          "value": null
+          "source_text": "",
+          "value": false
         },
         "image_url": "https://s3.mashina.kg/images/2026-10-31/10173406/a940db6fa5a37704e8a240798cfb7823_large.webp",
         "in_stock": {
-          "source_text": null,
-          "value": null
+          "source_text": "В пути",
+          "value": false
         },
         "interior_black": {
           "source_text": null,
           "value": null
         },
         "is_new": {
-          "source_text": null,
-          "value": null
+          "source_text": "новый автомобиль",
+          "value": true
         },
         "listing_id": "6ae55d85a3416b710adb13a5",
         "location": "Бишкек",
-        "mileage_km": null,
+        "mileage_km": 10,
         "model_match": {
-          "source_text": "Volkswagen Teramont I Рестайлинг (China Market) 2.0 AMT 2026 года выпуска от 3 541 709 сом в каталоге Mashina.kg. Состоя",
-          "value": false
+          "source_text": "Volkswagen Teramont Pro",
+          "value": true
         },
         "powertrain_match": {
           "source_text": null,
@@ -73352,18 +74240,19 @@
         },
         "target_id": "teramont-pro-2026",
         "target_name": "Volkswagen Teramont Pro 2026",
-        "title": "Volkswagen Teramont I Рестайлинг (China Market) 2.0 AMT — купить внедорожник 5 дв. от 3 541 709 сом в Кыргызстане: цвет серебристый, 2026 | Mashina.kg",
+        "title": "Volkswagen Teramont I Рестайлинг (China Market) 2.0 AMT — купить внедорожник 5 дв. от 3 541 725 сом в Кыргызстане: цвет серебристый, 2026 | Mashina.kg",
         "top_trim": {
           "source_text": null,
           "value": null
         },
         "url": "https://m.mashina.kg/details/volkswagen-teramont-6ae55d85a3416b710adb13a5",
         "vin": null,
-        "year": null
+        "year": 2026
       },
-      "misses": 1,
+      "misses": 0,
       "missing": [
-        "model_match"
+        "exterior_black",
+        "in_stock"
       ],
       "removed": false,
       "status": "irrelevant"
